@@ -1,0 +1,75 @@
+Timestamp,DeviceId,DeviceName,ActionType,RemoteIP,RemotePort,RemoteUrl,LocalIP,Protocol,RemoteIPType,InitiatingProcessFileName,InitiatingProcessCommandLine,InitiatingProcessAccountName
+2026-11-02T06:53:01Z,e42529a2da3224f4,zk-nb-14.zelenakancelar.example,ConnectionSuccess,192.0.2.140,443,outlook.office365.com,10.20.1.24,Tcp,Public,outlook.exe,"""OUTLOOK.EXE""",david.jelinek
+2026-11-02T07:16:01Z,4db3c36f13772813,zk-nb-06.zelenakancelar.example,ConnectionSuccess,10.20.0.5,88,,10.20.1.16,Tcp,Private,lsass.exe,lsass.exe,system
+2026-11-02T07:41:24Z,bebbb067539392b2,zk-nb-07.zelenakancelar.example,ConnectionSuccess,192.0.2.143,443,www.pocasi.example,10.20.1.17,Tcp,Public,msedge.exe,"""msedge.exe"" --profile-directory=Default",lucie.horakova
+2026-11-02T08:02:06Z,5ada66a8edd3b1ec,zk-nb-10.zelenakancelar.example,ConnectionSuccess,192.0.2.143,443,www.pocasi.example,10.20.1.20,Tcp,Public,msedge.exe,"""msedge.exe"" --profile-directory=Default",michal.urban
+2026-11-02T08:12:26Z,daf644bfdcbe2582,zk-nb-09.zelenakancelar.example,ConnectionSuccess,192.0.2.141,443,teams.microsoft.com,10.20.1.19,Tcp,Public,ms-teams.exe,ms-teams.exe,jakub.prochazka
+2026-11-02T08:46:11Z,4db3c36f13772813,zk-nb-06.zelenakancelar.example,ConnectionSuccess,192.0.2.142,443,www.papirnictvi-lipa.example,10.20.1.16,Tcp,Public,msedge.exe,"""msedge.exe"" --profile-directory=Default",ondrej.benes
+2026-11-02T09:32:00Z,4db3c36f13772813,zk-nb-06.zelenakancelar.example,ConnectionSuccess,10.20.0.10,3389,,10.20.1.16,Tcp,Private,mstsc.exe,mstsc.exe /v:zk-srv-file01,ondrej.benes
+2026-11-02T09:42:13Z,bd54871c91048af2,zk-nb-04.zelenakancelar.example,ConnectionSuccess,192.0.2.143,443,www.pocasi.example,10.20.1.14,Tcp,Public,msedge.exe,"""msedge.exe"" --profile-directory=Default",eva.novotna
+2026-11-02T09:51:36Z,bd54871c91048af2,zk-nb-04.zelenakancelar.example,ConnectionSuccess,192.0.2.140,443,outlook.office365.com,10.20.1.14,Tcp,Public,outlook.exe,"""OUTLOOK.EXE""",eva.novotna
+2026-11-02T09:51:43Z,e18e82ae8631cce1,zk-nb-01.zelenakancelar.example,ConnectionSuccess,192.0.2.143,443,www.pocasi.example,10.20.1.11,Tcp,Public,msedge.exe,"""msedge.exe"" --profile-directory=Default",jana.mala
+2026-11-02T10:05:52Z,bebbb067539392b2,zk-nb-07.zelenakancelar.example,ConnectionSuccess,10.20.0.10,445,,10.20.1.17,Tcp,Private,explorer.exe,explorer.exe,lucie.horakova
+2026-11-02T10:41:24Z,daf644bfdcbe2582,zk-nb-09.zelenakancelar.example,ConnectionSuccess,10.20.0.5,88,,10.20.1.19,Tcp,Private,lsass.exe,lsass.exe,system
+2026-11-02T11:03:52Z,e18e82ae8631cce1,zk-nb-01.zelenakancelar.example,ConnectionSuccess,10.20.0.5,88,,10.20.1.11,Tcp,Private,lsass.exe,lsass.exe,system
+2026-11-02T11:48:46Z,e42529a2da3224f4,zk-nb-14.zelenakancelar.example,ConnectionSuccess,192.0.2.143,443,www.pocasi.example,10.20.1.24,Tcp,Public,msedge.exe,"""msedge.exe"" --profile-directory=Default",david.jelinek
+2026-11-02T12:10:14Z,29366204eb57bc34,zk-nb-16.zelenakancelar.example,ConnectionSuccess,192.0.2.142,443,www.papirnictvi-lipa.example,10.20.1.26,Tcp,Public,msedge.exe,"""msedge.exe"" --profile-directory=Default",radek.fiala
+2026-11-02T12:25:26Z,5ada66a8edd3b1ec,zk-nb-10.zelenakancelar.example,ConnectionSuccess,10.20.0.10,445,,10.20.1.20,Tcp,Private,explorer.exe,explorer.exe,michal.urban
+2026-11-02T13:38:00Z,6f2d52916ba0fbfe,zk-nb-13.zelenakancelar.example,ConnectionSuccess,192.0.2.140,443,outlook.office365.com,10.20.1.23,Tcp,Public,outlook.exe,"""OUTLOOK.EXE""",alena.kucerova
+2026-11-02T14:20:43Z,4db3c36f13772813,zk-nb-06.zelenakancelar.example,ConnectionSuccess,10.20.0.10,445,,10.20.1.16,Tcp,Private,explorer.exe,explorer.exe,ondrej.benes
+2026-11-03T06:30:02Z,5e6937ebd1a8106c,zk-nb-15.zelenakancelar.example,ConnectionSuccess,192.0.2.140,443,outlook.office365.com,10.20.1.25,Tcp,Public,outlook.exe,"""OUTLOOK.EXE""",hana.ruzickova
+2026-11-03T06:43:49Z,8df5e0ccf56e5183,zk-nb-11.zelenakancelar.example,ConnectionSuccess,10.20.0.10,445,,10.20.1.21,Tcp,Private,explorer.exe,explorer.exe,tereza.pokorna
+2026-11-03T07:27:00Z,4db3c36f13772813,zk-nb-06.zelenakancelar.example,ConnectionSuccess,192.0.2.140,443,outlook.office365.com,10.20.1.16,Tcp,Public,outlook.exe,"""OUTLOOK.EXE""",ondrej.benes
+2026-11-03T07:31:00Z,daf644bfdcbe2582,zk-nb-09.zelenakancelar.example,ConnectionSuccess,10.20.0.5,88,,10.20.1.19,Tcp,Private,lsass.exe,lsass.exe,system
+2026-11-03T07:43:48Z,5ba398417e3807ce,zk-nb-03.zelenakancelar.example,ConnectionSuccess,192.0.2.142,443,www.papirnictvi-lipa.example,10.20.1.13,Tcp,Public,msedge.exe,"""msedge.exe"" --profile-directory=Default",tomas.kral
+2026-11-03T08:04:38Z,8583152b1e34de54,zk-nb-12.zelenakancelar.example,ConnectionSuccess,10.20.0.5,88,,10.20.1.22,Tcp,Private,lsass.exe,lsass.exe,system
+2026-11-03T08:42:18Z,bebbb067539392b2,zk-nb-07.zelenakancelar.example,ConnectionSuccess,203.0.113.145,443,,10.20.1.17,Tcp,Public,powershell.exe,powershell.exe -NoProfile -EncodedCommand ZASTUPNY-TEXT-CVICNY-ZAZNAM-NENI-TO-KOD,lucie.horakova
+2026-11-03T09:12:08Z,bebbb067539392b2,zk-nb-07.zelenakancelar.example,ConnectionSuccess,203.0.113.145,443,,10.20.1.17,Tcp,Public,powershell.exe,powershell.exe -NoProfile -EncodedCommand ZASTUPNY-TEXT-CVICNY-ZAZNAM-NENI-TO-KOD,lucie.horakova
+2026-11-03T09:14:20Z,8583152b1e34de54,zk-nb-12.zelenakancelar.example,ConnectionSuccess,10.20.0.10,445,,10.20.1.22,Tcp,Private,explorer.exe,explorer.exe,filip.marek
+2026-11-03T09:21:03Z,5ba398417e3807ce,zk-nb-03.zelenakancelar.example,ConnectionSuccess,192.0.2.142,443,www.papirnictvi-lipa.example,10.20.1.13,Tcp,Public,msedge.exe,"""msedge.exe"" --profile-directory=Default",tomas.kral
+2026-11-03T09:27:24Z,e18e82ae8631cce1,zk-nb-01.zelenakancelar.example,ConnectionSuccess,192.0.2.143,443,www.pocasi.example,10.20.1.11,Tcp,Public,msedge.exe,"""msedge.exe"" --profile-directory=Default",jana.mala
+2026-11-03T09:34:56Z,5ada66a8edd3b1ec,zk-nb-10.zelenakancelar.example,ConnectionSuccess,192.0.2.141,443,teams.microsoft.com,10.20.1.20,Tcp,Public,ms-teams.exe,ms-teams.exe,michal.urban
+2026-11-03T09:42:04Z,bebbb067539392b2,zk-nb-07.zelenakancelar.example,ConnectionSuccess,203.0.113.145,443,,10.20.1.17,Tcp,Public,powershell.exe,powershell.exe -NoProfile -EncodedCommand ZASTUPNY-TEXT-CVICNY-ZAZNAM-NENI-TO-KOD,lucie.horakova
+2026-11-03T10:12:00Z,bebbb067539392b2,zk-nb-07.zelenakancelar.example,ConnectionSuccess,203.0.113.145,443,,10.20.1.17,Tcp,Public,powershell.exe,powershell.exe -NoProfile -EncodedCommand ZASTUPNY-TEXT-CVICNY-ZAZNAM-NENI-TO-KOD,lucie.horakova
+2026-11-03T10:42:04Z,bebbb067539392b2,zk-nb-07.zelenakancelar.example,ConnectionSuccess,203.0.113.145,443,,10.20.1.17,Tcp,Public,powershell.exe,powershell.exe -NoProfile -EncodedCommand ZASTUPNY-TEXT-CVICNY-ZAZNAM-NENI-TO-KOD,lucie.horakova
+2026-11-03T11:12:10Z,bebbb067539392b2,zk-nb-07.zelenakancelar.example,ConnectionSuccess,203.0.113.145,443,,10.20.1.17,Tcp,Public,powershell.exe,powershell.exe -NoProfile -EncodedCommand ZASTUPNY-TEXT-CVICNY-ZAZNAM-NENI-TO-KOD,lucie.horakova
+2026-11-03T11:42:10Z,bebbb067539392b2,zk-nb-07.zelenakancelar.example,ConnectionSuccess,203.0.113.145,443,,10.20.1.17,Tcp,Public,powershell.exe,powershell.exe -NoProfile -EncodedCommand ZASTUPNY-TEXT-CVICNY-ZAZNAM-NENI-TO-KOD,lucie.horakova
+2026-11-03T11:48:48Z,5ada66a8edd3b1ec,zk-nb-10.zelenakancelar.example,ConnectionSuccess,192.0.2.143,443,www.pocasi.example,10.20.1.20,Tcp,Public,msedge.exe,"""msedge.exe"" --profile-directory=Default",michal.urban
+2026-11-03T12:12:04Z,bebbb067539392b2,zk-nb-07.zelenakancelar.example,ConnectionSuccess,203.0.113.145,443,,10.20.1.17,Tcp,Public,powershell.exe,powershell.exe -NoProfile -EncodedCommand ZASTUPNY-TEXT-CVICNY-ZAZNAM-NENI-TO-KOD,lucie.horakova
+2026-11-03T12:42:03Z,bebbb067539392b2,zk-nb-07.zelenakancelar.example,ConnectionSuccess,203.0.113.145,443,,10.20.1.17,Tcp,Public,powershell.exe,powershell.exe -NoProfile -EncodedCommand ZASTUPNY-TEXT-CVICNY-ZAZNAM-NENI-TO-KOD,lucie.horakova
+2026-11-03T12:50:41Z,8df5e0ccf56e5183,zk-nb-11.zelenakancelar.example,ConnectionSuccess,10.20.0.10,445,,10.20.1.21,Tcp,Private,explorer.exe,explorer.exe,tereza.pokorna
+2026-11-03T13:12:05Z,bebbb067539392b2,zk-nb-07.zelenakancelar.example,ConnectionSuccess,203.0.113.145,443,,10.20.1.17,Tcp,Public,powershell.exe,powershell.exe -NoProfile -EncodedCommand ZASTUPNY-TEXT-CVICNY-ZAZNAM-NENI-TO-KOD,lucie.horakova
+2026-11-03T13:27:37Z,bebbb067539392b2,zk-nb-07.zelenakancelar.example,ConnectionSuccess,192.0.2.141,443,teams.microsoft.com,10.20.1.17,Tcp,Public,ms-teams.exe,ms-teams.exe,lucie.horakova
+2026-11-03T13:34:49Z,5ada66a8edd3b1ec,zk-nb-10.zelenakancelar.example,ConnectionSuccess,10.20.0.10,445,,10.20.1.20,Tcp,Private,explorer.exe,explorer.exe,michal.urban
+2026-11-03T13:37:13Z,8df5e0ccf56e5183,zk-nb-11.zelenakancelar.example,ConnectionSuccess,10.20.0.10,445,,10.20.1.21,Tcp,Private,explorer.exe,explorer.exe,tereza.pokorna
+2026-11-03T14:22:12Z,bd54871c91048af2,zk-nb-04.zelenakancelar.example,ConnectionSuccess,192.0.2.141,443,teams.microsoft.com,10.20.1.14,Tcp,Public,ms-teams.exe,ms-teams.exe,eva.novotna
+2026-11-03T14:23:24Z,4db3c36f13772813,zk-nb-06.zelenakancelar.example,ConnectionSuccess,192.0.2.143,443,www.pocasi.example,10.20.1.16,Tcp,Public,msedge.exe,"""msedge.exe"" --profile-directory=Default",ondrej.benes
+2026-11-04T06:40:19Z,daf644bfdcbe2582,zk-nb-09.zelenakancelar.example,ConnectionSuccess,192.0.2.143,443,www.pocasi.example,10.20.1.19,Tcp,Public,msedge.exe,"""msedge.exe"" --profile-directory=Default",jakub.prochazka
+2026-11-04T08:14:37Z,e42529a2da3224f4,zk-nb-14.zelenakancelar.example,ConnectionSuccess,10.20.0.10,445,,10.20.1.24,Tcp,Private,explorer.exe,explorer.exe,david.jelinek
+2026-11-04T08:45:27Z,4db3c36f13772813,zk-nb-06.zelenakancelar.example,ConnectionSuccess,192.0.2.142,443,www.papirnictvi-lipa.example,10.20.1.16,Tcp,Public,msedge.exe,"""msedge.exe"" --profile-directory=Default",ondrej.benes
+2026-11-04T10:11:54Z,bebbb067539392b2,zk-nb-07.zelenakancelar.example,ConnectionSuccess,10.20.0.10,3389,,10.20.1.17,Tcp,Private,mstsc.exe,mstsc.exe /v:zk-srv-file01,lucie.horakova
+2026-11-04T10:29:09Z,bebbb067539392b2,zk-nb-07.zelenakancelar.example,ConnectionSuccess,192.0.2.142,443,www.papirnictvi-lipa.example,10.20.1.17,Tcp,Public,msedge.exe,"""msedge.exe"" --profile-directory=Default",lucie.horakova
+2026-11-04T10:40:30Z,bc86e5a34a92bd66,zk-srv-file01.zelenakancelar.example,ConnectionSuccess,203.0.113.145,443,,10.20.0.10,Tcp,Public,curl.exe,curl.exe ZASTUPNY-TEXT,svc-zaloha
+2026-11-04T11:12:22Z,889c944dba469816,zk-nb-08.zelenakancelar.example,ConnectionSuccess,10.20.0.10,445,,10.20.1.18,Tcp,Private,explorer.exe,explorer.exe,katerina.vesela
+2026-11-04T11:24:27Z,889c944dba469816,zk-nb-08.zelenakancelar.example,ConnectionSuccess,192.0.2.141,443,teams.microsoft.com,10.20.1.18,Tcp,Public,ms-teams.exe,ms-teams.exe,katerina.vesela
+2026-11-04T11:31:26Z,7ac6f42ea91e0306,zk-nb-05.zelenakancelar.example,ConnectionSuccess,192.0.2.141,443,teams.microsoft.com,10.20.1.15,Tcp,Public,ms-teams.exe,ms-teams.exe,martin.dvorak
+2026-11-04T12:17:13Z,889c944dba469816,zk-nb-08.zelenakancelar.example,ConnectionSuccess,192.0.2.141,443,teams.microsoft.com,10.20.1.18,Tcp,Public,ms-teams.exe,ms-teams.exe,katerina.vesela
+2026-11-04T12:22:05Z,6f2d52916ba0fbfe,zk-nb-13.zelenakancelar.example,ConnectionSuccess,10.20.0.5,88,,10.20.1.23,Tcp,Private,lsass.exe,lsass.exe,system
+2026-11-04T12:24:47Z,daf644bfdcbe2582,zk-nb-09.zelenakancelar.example,ConnectionSuccess,10.20.0.5,88,,10.20.1.19,Tcp,Private,lsass.exe,lsass.exe,system
+2026-11-04T12:29:04Z,e18e82ae8631cce1,zk-nb-01.zelenakancelar.example,ConnectionSuccess,192.0.2.141,443,teams.microsoft.com,10.20.1.11,Tcp,Public,ms-teams.exe,ms-teams.exe,jana.mala
+2026-11-04T13:12:28Z,5e6937ebd1a8106c,zk-nb-15.zelenakancelar.example,ConnectionSuccess,192.0.2.143,443,www.pocasi.example,10.20.1.25,Tcp,Public,msedge.exe,"""msedge.exe"" --profile-directory=Default",hana.ruzickova
+2026-11-04T13:20:17Z,29366204eb57bc34,zk-nb-16.zelenakancelar.example,ConnectionSuccess,192.0.2.140,443,outlook.office365.com,10.20.1.26,Tcp,Public,outlook.exe,"""OUTLOOK.EXE""",radek.fiala
+2026-11-05T07:45:35Z,5e6937ebd1a8106c,zk-nb-15.zelenakancelar.example,ConnectionSuccess,192.0.2.142,443,www.papirnictvi-lipa.example,10.20.1.25,Tcp,Public,msedge.exe,"""msedge.exe"" --profile-directory=Default",hana.ruzickova
+2026-11-05T08:47:26Z,5ba398417e3807ce,zk-nb-03.zelenakancelar.example,ConnectionSuccess,192.0.2.142,443,www.papirnictvi-lipa.example,10.20.1.13,Tcp,Public,msedge.exe,"""msedge.exe"" --profile-directory=Default",tomas.kral
+2026-11-05T08:57:11Z,5e6937ebd1a8106c,zk-nb-15.zelenakancelar.example,ConnectionSuccess,192.0.2.141,443,teams.microsoft.com,10.20.1.25,Tcp,Public,ms-teams.exe,ms-teams.exe,hana.ruzickova
+2026-11-05T09:20:27Z,e42529a2da3224f4,zk-nb-14.zelenakancelar.example,ConnectionSuccess,192.0.2.140,443,outlook.office365.com,10.20.1.24,Tcp,Public,outlook.exe,"""OUTLOOK.EXE""",david.jelinek
+2026-11-05T09:32:00Z,4db3c36f13772813,zk-nb-06.zelenakancelar.example,ConnectionSuccess,10.20.0.10,3389,,10.20.1.16,Tcp,Private,mstsc.exe,mstsc.exe /v:zk-srv-file01,ondrej.benes
+2026-11-05T09:38:10Z,e42529a2da3224f4,zk-nb-14.zelenakancelar.example,ConnectionSuccess,10.20.0.10,445,,10.20.1.24,Tcp,Private,explorer.exe,explorer.exe,david.jelinek
+2026-11-05T10:24:54Z,5ada66a8edd3b1ec,zk-nb-10.zelenakancelar.example,ConnectionSuccess,10.20.0.10,445,,10.20.1.20,Tcp,Private,explorer.exe,explorer.exe,michal.urban
+2026-11-05T10:56:37Z,889c944dba469816,zk-nb-08.zelenakancelar.example,ConnectionSuccess,192.0.2.142,443,www.papirnictvi-lipa.example,10.20.1.18,Tcp,Public,msedge.exe,"""msedge.exe"" --profile-directory=Default",katerina.vesela
+2026-11-05T11:09:58Z,94c4d87eec8e4b2d,zk-nb-02.zelenakancelar.example,ConnectionSuccess,10.20.0.10,445,,10.20.1.12,Tcp,Private,explorer.exe,explorer.exe,petr.svoboda
+2026-11-05T11:47:19Z,7ac6f42ea91e0306,zk-nb-05.zelenakancelar.example,ConnectionSuccess,192.0.2.142,443,www.papirnictvi-lipa.example,10.20.1.15,Tcp,Public,msedge.exe,"""msedge.exe"" --profile-directory=Default",martin.dvorak
+2026-11-05T13:48:06Z,6f2d52916ba0fbfe,zk-nb-13.zelenakancelar.example,ConnectionSuccess,10.20.0.5,88,,10.20.1.23,Tcp,Private,lsass.exe,lsass.exe,system
+2026-11-05T14:18:06Z,889c944dba469816,zk-nb-08.zelenakancelar.example,ConnectionSuccess,10.20.0.10,445,,10.20.1.18,Tcp,Private,explorer.exe,explorer.exe,katerina.vesela
+2026-11-05T14:32:57Z,e18e82ae8631cce1,zk-nb-01.zelenakancelar.example,ConnectionSuccess,192.0.2.143,443,www.pocasi.example,10.20.1.11,Tcp,Public,msedge.exe,"""msedge.exe"" --profile-directory=Default",jana.mala
+2026-11-05T15:12:48Z,4db3c36f13772813,zk-nb-06.zelenakancelar.example,ConnectionSuccess,10.20.0.10,445,,10.20.1.16,Tcp,Private,explorer.exe,explorer.exe,ondrej.benes

@@ -1,0 +1,40 @@
+{
+    "location": "westeurope",
+    "properties": {
+        "dataSources": {
+            "windowsEventLogs": [
+                {
+                    "streams": [
+                        "Microsoft-SecurityEvent"
+                    ],
+                    "xPathQueries": [
+                        "Security!*[System[(EventID=4624 and EventID=4625)]]",
+                        "Security!*[System[(EventID=) or (EventID=4634) or (EventID=4672)]]",
+                        "Security!*[System[(EventID=1102) or (EventID=4719) or (EventID=4720) or (EventID=4722) or (EventID=4723) or (EventID=4724) or (EventID=4725) or (EventID=4726) or (EventID=4727) or (EventID=4728) or (EventID=4729) or (EventID=4732) or (EventID=4733) or (EventID=4735) or (EventID=4737) or (EventID=4738) or (EventID=4739) or (EventID=4740) or (EventID=4754) or (EventID=4755) or (EventID=4756) or (EventID=4757)]]",
+                        "*[System[(EventID=4688)]] and *[EventData[Data[@Name='NewProcessName' and contains(., 'powershell')]]]",
+                        "Security!*[System[(EventID=4104)]]"
+                    ],
+                    "name": "eventLogsDataSource"
+                }
+            ]
+        },
+        "destinations": {
+            "logAnalytics": [
+                {
+                    "workspaceResourceId": "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}",
+                    "name": "centralWorkspace"
+                }
+            ]
+        },
+        "dataFlows": [
+            {
+                "streams": [
+                    "Microsoft-Syslog"
+                ],
+                "destinations": [
+                    "sentinelWorkspace"
+                ]
+            }
+        ]
+    }
+}

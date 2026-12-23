@@ -1,0 +1,128 @@
+// Lab 05: Vlastní detekční pravidlo a MITRE ATT&CK (lekce 11 a 12)
+//
+// Jak s tím pracovat:
+//  - Podrobné zadání a nápovědy jsou v README.md, řešení v solution/reseni.kql.md.
+//  - Spouštěj vždy jen jeden dotaz, ne celý soubor.
+//  - Kostry jsou v komentáři. Zkopíruj je, smaž // a nahraď ___.
+//  - Data jsou z 2. až 5. 11. 2026. Používej between (datetime(...) .. datetime(...)), ne ago().
+//  - Verze pro portál: bez filtru času, bez komentářů a s ReportId. Tady ji nespustíš.
+
+
+// ---------------------------------------------------------------------------
+// ÚKOL 1: Lovecký dotaz
+// Tabulka: DeviceProcessEvents
+// Spuštění powershell.exe podle rodičovského procesu.
+// Sloupce: InitiatingProcessFileName, Pocet, Zarizeni, Kodovanych
+//
+// DeviceProcessEvents
+// | where Timestamp between (datetime(2026-11-02) .. datetime(2026-11-06))
+// | where FileName =~ "___"
+// | summarize Pocet = count(), Zarizeni = dcount(___), Kodovanych = countif(___) by ___
+
+// Můj dotaz:
+
+
+// Stačí hledat kódovaný příkaz? Proč:
+
+
+// ---------------------------------------------------------------------------
+// ÚKOL 2: Pravidlo A, Office spustil příkazový řádek nebo PowerShell
+// Tabulka: DeviceProcessEvents
+//
+// DeviceProcessEvents
+// | where Timestamp between (datetime(2026-11-02) .. datetime(2026-11-06))
+// | where InitiatingProcessFileName in~ (___)
+// | where FileName in~ (___)
+// | project ___
+
+// Cvičná verze:
+
+
+// Verze pro portál:
+
+
+// ---------------------------------------------------------------------------
+// ÚKOL 3: Pravidlo B, opakovaná neúspěšná přihlášení
+// Tabulka: DeviceLogonEvents
+//
+// DeviceLogonEvents
+// | where Timestamp between (datetime(2026-11-02) .. datetime(2026-11-06))
+// | where ActionType == "LogonFailed"
+// | summarize FailedCount = count(), arg_max(Timestamp, ___) by DeviceId, ___
+// | where FailedCount >= ___
+
+// Cvičná verze:
+
+
+// Verze pro portál:
+
+
+// Cílové zařízení / zdrojové zařízení:
+
+
+// ---------------------------------------------------------------------------
+// ÚKOL 4: Které hodinové běhy událost uvidí
+// Tabulka: DeviceProcessEvents
+//
+// let frekvence = 1h;
+// let lookback = 4h;
+// DeviceProcessEvents
+// | where Timestamp between (datetime(2026-11-02) .. datetime(2026-11-06))
+// | where InitiatingProcessFileName =~ "winword.exe" and FileName =~ "powershell.exe"
+// | extend Beh = range(___, ___, frekvence)
+// | mv-expand Beh to typeof(datetime)
+// | project Timestamp, DeviceName, Beh
+
+// Můj dotaz:
+
+
+// Počet běhů / počet alertů:
+
+
+// ---------------------------------------------------------------------------
+// ÚKOL 5: bez dotazu, vyplň navrh-pravidla.md
+
+
+// ---------------------------------------------------------------------------
+// ÚKOL 6: Pravidlo C, tři různé průzkumné nástroje na jednom zařízení
+// Tabulka: DeviceProcessEvents
+//
+// DeviceProcessEvents
+// | where Timestamp between (datetime(2026-11-02) .. datetime(2026-11-06))
+// | where FileName in~ ("whoami.exe", "net.exe", "nltest.exe")
+// | summarize Nastroju = ___, Nastroje = ___, arg_max(Timestamp, ___) by DeviceId, DeviceName
+// | where ___
+
+// Cvičná verze:
+
+
+// Verze pro portál:
+
+
+// ---------------------------------------------------------------------------
+// ÚKOL 7: Techniky v existujících alertech
+// Tabulka: AlertInfo
+//
+// AlertInfo
+// | where Timestamp between (datetime(2026-11-02) .. datetime(2026-11-06))
+// | extend Pole = parse_json(___)
+// | mv-expand Technika = ___ to typeof(string)
+// | where Technika != ""
+// | project ___
+
+// Můj dotaz:
+
+
+// ---------------------------------------------------------------------------
+// ÚKOL 8: Najdou pravidla A, B a C něco?
+// Každé pravidlo ulož do let, na konci přidej extend Pravidlo = "A" a spoj je přes union.
+// Sloupce: Pravidlo, Timestamp, DeviceName
+
+// Můj dotaz:
+
+
+// ---------------------------------------------------------------------------
+// BONUS: Pravidlo D, server navázal spojení na veřejnou adresu
+// Tabulka: DeviceNetworkEvents (sloupec RemoteIPType)
+
+// Můj dotaz:

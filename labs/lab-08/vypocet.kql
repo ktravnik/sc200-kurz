@@ -1,0 +1,36 @@
+// Lab 08: Retence a náklady, výpočet objemů v GB
+// Zadání je v README.md, řešení v solution/reseni.kql.md.
+//
+// Objemy jsou smyšlené a odpovídají souboru tabulky.csv. Tabulka je přímo
+// v dotazu, takže nemusíš vkládat nic z labs/data/data.kql.
+//
+// Teď je vyplněný DNEŠNÍ stav: všechno Analytics, 365 / 365 dnů.
+// Pro svůj návrh přepiš u každého řádku poslední tři hodnoty:
+//   Vrstva:    "Analytics", "Lake" nebo "XDR"
+//   Analytics: dny v rychlé vrstvě (u "Lake" 0, u "XDR" 30)
+//   Total:     celková doba ve dnech (u "XDR" 30)
+//
+// Součet za všechny tabulky: smaž // na začátku posledních řádků.
+let Navrh = datatable(Tabulka:string, MBzaDen:real, UctovanyIngest:bool, Vrstva:string, Analytics:long, Total:long)[
+"SigninLogs", 1200.0, true, "Analytics", 365, 365,
+"SecurityEvent", 4200.0, true, "Analytics", 365, 365,
+"CommonSecurityLog", 18000.0, true, "Analytics", 365, 365,
+"Syslog", 2400.0, true, "Analytics", 365, 365,
+"OfficeActivity", 900.0, false, "Analytics", 365, 365,
+"MicrosoftGraphActivityLogs", 3600.0, true, "Analytics", 365, 365,
+"ThreatIntelIndicators", 60.0, true, "Analytics", 365, 365,
+"EmailEvents", 600.0, true, "Analytics", 365, 365,
+"DeviceNetworkEvents", 6000.0, true, "Analytics", 365, 365,
+"DeviceProcessEvents", 4800.0, true, "Analytics", 365, 365
+];
+Navrh
+| extend GBzaDen = MBzaDen / 1000.0
+| extend IngestAnalytics = iff(Vrstva == "Analytics", GBzaDen * 30, 0.0)
+| extend IngestLake = iff(Vrstva == "Lake", GBzaDen * 30, 0.0)
+| extend AnalyticsNad90 = iff(Vrstva == "Analytics" and Analytics > 90, GBzaDen * (Analytics - 90), 0.0)
+| extend JenLake = iff(Vrstva == "XDR", 0.0, GBzaDen * (Total - Analytics))
+| extend JenLakeUctovano = JenLake / 6.0
+| project Tabulka, Vrstva, Analytics, Total, UctovanyIngest, IngestAnalytics = round(IngestAnalytics, 2), IngestLake = round(IngestLake, 2), AnalyticsNad90 = round(AnalyticsNad90, 2), JenLake = round(JenLake, 2), JenLakeUctovano = round(JenLakeUctovano, 2)
+| sort by IngestAnalytics desc, IngestLake desc, Tabulka asc
+// | summarize IngestAnalytics = round(sum(IngestAnalytics), 2), Uctovany = round(sumif(IngestAnalytics, UctovanyIngest), 2), IngestLake = round(sum(IngestLake), 2),
+//     AnalyticsNad90 = round(sum(AnalyticsNad90), 2), JenLake = round(sum(JenLake), 2), JenLakeUctovano = round(sum(JenLakeUctovano), 2)

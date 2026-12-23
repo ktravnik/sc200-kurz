@@ -1,0 +1,53 @@
+TimeGenerated,Computer,HostIP,Facility,SeverityLevel,ProcessName,ProcessID,SyslogMessage
+2026-11-02T03:05:00Z,zk-lnx-web01,10.20.0.20,auth,err,sshd,4100,Failed password for root from 203.0.113.77 port 40000 ssh2
+2026-11-02T03:05:31Z,zk-lnx-web01,10.20.0.20,auth,err,sshd,4101,Failed password for invalid user admin from 203.0.113.77 port 40013 ssh2
+2026-11-02T03:06:02Z,zk-lnx-web01,10.20.0.20,auth,err,sshd,4102,Failed password for invalid user oracle from 203.0.113.77 port 40026 ssh2
+2026-11-02T03:06:33Z,zk-lnx-web01,10.20.0.20,auth,err,sshd,4103,Failed password for invalid user ubuntu from 203.0.113.77 port 40039 ssh2
+2026-11-02T03:07:04Z,zk-lnx-web01,10.20.0.20,auth,err,sshd,4104,Failed password for root from 203.0.113.77 port 40052 ssh2
+2026-11-02T03:07:35Z,zk-lnx-web01,10.20.0.20,auth,err,sshd,4105,Failed password for invalid user admin from 203.0.113.77 port 40065 ssh2
+2026-11-02T03:08:06Z,zk-lnx-web01,10.20.0.20,auth,err,sshd,4106,Failed password for invalid user oracle from 203.0.113.77 port 40078 ssh2
+2026-11-02T03:08:37Z,zk-lnx-web01,10.20.0.20,auth,err,sshd,4107,Failed password for invalid user ubuntu from 203.0.113.77 port 40091 ssh2
+2026-11-02T03:09:08Z,zk-lnx-web01,10.20.0.20,auth,err,sshd,4108,Failed password for root from 203.0.113.77 port 40104 ssh2
+2026-11-02T03:09:39Z,zk-lnx-web01,10.20.0.20,auth,err,sshd,4109,Failed password for invalid user admin from 203.0.113.77 port 40117 ssh2
+2026-11-02T03:10:10Z,zk-lnx-web01,10.20.0.20,auth,err,sshd,4110,Failed password for invalid user oracle from 203.0.113.77 port 40130 ssh2
+2026-11-02T03:10:41Z,zk-lnx-web01,10.20.0.20,auth,err,sshd,4111,Failed password for invalid user ubuntu from 203.0.113.77 port 40143 ssh2
+2026-11-02T03:26:45Z,zk-lnx-web01,10.20.0.20,cron,info,CRON,21128,(root) CMD (/usr/local/bin/zaloha-webu.sh)
+2026-11-02T07:50:48Z,zk-lnx-web01,10.20.0.20,daemon,info,systemd-resolved,612,Clock change detected. Flushing caches.
+2026-11-02T08:32:00Z,zk-lnx-web01,10.20.0.20,auth,info,sshd,16868,Accepted publickey for spravce from 10.20.1.16 port 50122 ssh2: ED25519
+2026-11-02T10:33:40Z,zk-lnx-web01,10.20.0.20,daemon,notice,nginx,28855,signal process started
+2026-11-02T12:44:34Z,zk-lnx-web01,10.20.0.20,daemon,notice,nginx,9148,signal process started
+2026-11-02T16:26:50Z,zk-lnx-web01,10.20.0.20,daemon,info,systemd-resolved,612,Clock change detected. Flushing caches.
+2026-11-02T17:23:56Z,zk-lnx-web01,10.20.0.20,cron,info,CRON,14974,(root) CMD (/usr/local/bin/zaloha-webu.sh)
+2026-11-02T18:47:49Z,zk-lnx-web01,10.20.0.20,cron,info,CRON,4514,(root) CMD (/usr/local/bin/zaloha-webu.sh)
+2026-11-02T22:38:50Z,zk-lnx-web01,10.20.0.20,daemon,info,systemd,1,Started Daily apt download activities.
+2026-11-03T00:24:10Z,zk-lnx-web01,10.20.0.20,daemon,notice,nginx,7608,signal process started
+2026-11-03T02:38:52Z,zk-lnx-web01,10.20.0.20,daemon,info,systemd,1,Started Daily apt download activities.
+2026-11-03T05:14:20Z,zk-lnx-web01,10.20.0.20,cron,info,CRON,29171,(root) CMD (/usr/local/bin/zaloha-webu.sh)
+2026-11-03T08:03:10Z,zk-lnx-web01,10.20.0.20,daemon,notice,nginx,7305,signal process started
+2026-11-03T08:57:00Z,zk-lnx-web01,10.20.0.20,auth,info,sshd,28280,Accepted publickey for spravce from 10.20.1.16 port 50122 ssh2: ED25519
+2026-11-03T09:56:06Z,zk-lnx-web01,10.20.0.20,cron,info,CRON,4917,(root) CMD (/usr/local/bin/zaloha-webu.sh)
+2026-11-03T12:28:35Z,zk-lnx-web01,10.20.0.20,daemon,info,systemd-resolved,612,Clock change detected. Flushing caches.
+2026-11-03T14:09:11Z,zk-lnx-web01,10.20.0.20,daemon,notice,nginx,24930,signal process started
+2026-11-03T20:15:31Z,zk-lnx-web01,10.20.0.20,cron,info,CRON,6710,(root) CMD (/usr/local/bin/zaloha-webu.sh)
+2026-11-04T02:05:54Z,zk-lnx-web01,10.20.0.20,cron,info,CRON,2646,(root) CMD (/usr/local/bin/zaloha-webu.sh)
+2026-11-04T08:22:00Z,zk-lnx-web01,10.20.0.20,auth,info,sshd,30576,Accepted publickey for spravce from 10.20.1.16 port 50122 ssh2: ED25519
+2026-11-04T08:34:59Z,zk-lnx-web01,10.20.0.20,daemon,info,systemd,1,Started Daily apt download activities.
+2026-11-04T10:34:15Z,zk-lnx-web01,10.20.0.20,daemon,info,systemd,1,Started Daily apt download activities.
+2026-11-04T10:49:52Z,zk-lnx-web01,10.20.0.20,cron,info,CRON,12007,(root) CMD (/usr/local/bin/zaloha-webu.sh)
+2026-11-04T16:24:36Z,zk-lnx-web01,10.20.0.20,daemon,info,systemd,1,Started Daily apt download activities.
+2026-11-04T23:05:54Z,zk-lnx-web01,10.20.0.20,daemon,info,systemd,1,Started Daily apt download activities.
+2026-11-04T23:49:19Z,zk-lnx-web01,10.20.0.20,cron,info,CRON,28854,(root) CMD (/usr/local/bin/zaloha-webu.sh)
+2026-11-05T01:27:03Z,zk-lnx-web01,10.20.0.20,cron,info,CRON,5135,(root) CMD (/usr/local/bin/zaloha-webu.sh)
+2026-11-05T02:31:41Z,zk-lnx-web01,10.20.0.20,daemon,notice,nginx,18616,signal process started
+2026-11-05T03:14:00Z,zk-lnx-web01,10.20.0.20,daemon,notice,nginx,31926,signal process started
+2026-11-05T08:32:00Z,zk-lnx-web01,10.20.0.20,auth,info,sshd,27081,Accepted publickey for spravce from 10.20.1.16 port 50122 ssh2: ED25519
+2026-11-05T08:59:24Z,zk-lnx-web01,10.20.0.20,cron,info,CRON,20600,(root) CMD (/usr/local/bin/zaloha-webu.sh)
+2026-11-05T12:44:39Z,zk-lnx-web01,10.20.0.20,daemon,info,systemd,1,Started Daily apt download activities.
+2026-11-05T12:51:41Z,zk-lnx-web01,10.20.0.20,daemon,info,systemd,1,Started Daily apt download activities.
+2026-11-05T19:34:49Z,zk-lnx-web01,10.20.0.20,cron,info,CRON,23300,(root) CMD (/usr/local/bin/zaloha-webu.sh)
+2026-11-05T20:06:53Z,zk-lnx-web01,10.20.0.20,daemon,notice,nginx,7591,signal process started
+2026-11-05T20:07:51Z,zk-lnx-web01,10.20.0.20,daemon,notice,nginx,28166,signal process started
+2026-11-05T21:17:01Z,zk-lnx-web01,10.20.0.20,daemon,info,systemd,1,Started Daily apt download activities.
+2026-11-05T21:49:36Z,zk-lnx-web01,10.20.0.20,daemon,info,systemd-resolved,612,Clock change detected. Flushing caches.
+2026-11-05T22:05:58Z,zk-lnx-web01,10.20.0.20,daemon,notice,nginx,11650,signal process started
+2026-11-05T23:55:15Z,zk-lnx-web01,10.20.0.20,cron,info,CRON,12360,(root) CMD (/usr/local/bin/zaloha-webu.sh)

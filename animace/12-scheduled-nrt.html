@@ -1,0 +1,64 @@
+<figure class="anim" id="anim-12">
+<style>
+#anim-12{background:#fffdf8;text-align:center}
+#anim-12 svg{display:block;width:100%;height:auto;margin:0 auto .5rem;font-family:"Source Sans 3","Segoe UI",Arial,sans-serif;font-size:14px}
+#anim-12 text{fill:#2b2620}
+#anim-12 .h{font-weight:700}
+#anim-12 .t{font-weight:700;font-size:16px;fill:#1f4e79}
+#anim-12 .m{fill:#5f564b}
+#anim-12 .c{text-anchor:middle}
+#anim-12 .e{text-anchor:end}
+#anim-12 .win{fill:#e4eef6;stroke:#1f4e79}
+#anim-12 .winx{fill:#f6e3dd;stroke:#9a3b2f;stroke-width:1.5}
+#anim-12 .run{fill:#1f4e79}
+#anim-12 .red{fill:#9a3b2f}
+#anim-12 .dl{fill:none;stroke:#9a3b2f;stroke-width:2;stroke-dasharray:5 4}
+#anim-12 .ax{fill:none;stroke:#b9af9f;stroke-width:1.5}
+#anim-12 .cov{fill:#fffdf8;opacity:0}
+#anim-12 .now{stroke:#1f4e79;stroke-width:2;opacity:0}
+#anim-12 button{font:inherit;font-size:.85rem;padding:.25rem .8rem;border:1px solid #1f4e79;border-radius:6px;background:#fffdf8;color:#1f4e79;cursor:pointer}
+#anim-12 .cov{animation:k12-cov 14s linear infinite}
+#anim-12 .now{animation:k12-now 14s linear infinite}
+#anim-12 .ev{animation:k12-ev 14s infinite}
+#anim-12 .an{animation:k12-an 14s infinite}
+#anim-12 .as{animation:k12-as 14s infinite}
+@keyframes k12-cov{0%,4%{opacity:1;transform:translateX(0)}84%{opacity:1;transform:translateX(570px)}85%,100%{opacity:0;transform:translateX(570px)}}
+@keyframes k12-now{0%,4%{opacity:1;transform:translateX(-570px)}84%{opacity:1;transform:translateX(0)}87%,100%{opacity:0;transform:translateX(0)}}
+@keyframes k12-ev{0%,22%{opacity:0}23%,97%{opacity:1}100%{opacity:0}}
+@keyframes k12-an{0%,36%{opacity:0}38%,97%{opacity:1}100%{opacity:0}}
+@keyframes k12-as{0%,57.3%{opacity:0}59.3%,97%{opacity:1}100%{opacity:0}}
+#anim-12.paused svg *{animation-play-state:paused!important}
+@media print{#anim-12 svg *{animation:none!important}#anim-12 button{display:none}}
+@media (prefers-reduced-motion:reduce){#anim-12 svg *{animation:none!important}#anim-12 button{display:none}}
+</style>
+<svg viewBox="0 0 720 332" role="img" aria-label="Časová osa patnácti minut: událost v čase 3,5 minuty zachytí NRT v šesté minutě a pravidlo Scheduled s pětiminutovým oknem v desáté minutě.">
+<path class="ax" d="M130 52H700M130 47V57M320 47V57M510 47V57M700 47V57"/>
+<text class="m c" x="130" y="40">0 min</text><text class="m c" x="320" y="40">5 min</text><text class="m c" x="510" y="40">10 min</text><text class="m e" x="706" y="40">15 min</text>
+
+<text class="t" x="12" y="92">Scheduled</text><text class="m" x="12" y="112">každých 5 min</text>
+<rect class="winx" x="130" y="74" width="190" height="26"/><rect class="win" x="320" y="74" width="190" height="26"/><rect class="win" x="510" y="74" width="190" height="26"/>
+<text x="138" y="92">okno 0–5 min</text><text x="328" y="92">okno 5–10 min</text><text x="518" y="92">okno 10–15 min</text>
+<path class="dl" d="M320 128H503"/><text class="c" x="415" y="121">zpoždění 5 min</text>
+<circle class="run" cx="320" cy="128" r="7"/><circle class="red" cx="510" cy="128" r="8"/><circle class="run" cx="700" cy="128" r="7"/>
+
+<path class="ax" d="M12 184H706"/>
+<text class="t" x="12" y="220">NRT</text><text class="m" x="12" y="240">každou minutu</text>
+<g class="win"><rect x="130" y="204" width="38" height="26"/><rect x="168" y="204" width="38" height="26"/><rect x="206" y="204" width="38" height="26"/><rect x="282" y="204" width="38" height="26"/><rect x="320" y="204" width="38" height="26"/><rect x="358" y="204" width="38" height="26"/><rect x="396" y="204" width="38" height="26"/><rect x="434" y="204" width="38" height="26"/><rect x="472" y="204" width="38" height="26"/><rect x="510" y="204" width="38" height="26"/><rect x="548" y="204" width="38" height="26"/><rect x="586" y="204" width="38" height="26"/><rect x="624" y="204" width="38" height="26"/><rect x="662" y="204" width="38" height="26"/></g>
+<rect class="winx" x="244" y="204" width="38" height="26"/>
+<path class="dl" d="M282 250H351"/>
+<g class="run"><circle cx="168" cy="250" r="5"/><circle cx="206" cy="250" r="5"/><circle cx="244" cy="250" r="5"/><circle cx="282" cy="250" r="5"/><circle cx="320" cy="250" r="5"/><circle cx="396" cy="250" r="5"/><circle cx="434" cy="250" r="5"/><circle cx="472" cy="250" r="5"/><circle cx="510" cy="250" r="5"/><circle cx="548" cy="250" r="5"/><circle cx="586" cy="250" r="5"/><circle cx="624" cy="250" r="5"/><circle cx="662" cy="250" r="5"/><circle cx="700" cy="250" r="5"/></g>
+<circle class="red" cx="358" cy="250" r="8"/>
+<text x="440" y="283">zpoždění 2 min, okno 1 min</text>
+
+<rect class="cov" x="130" y="60" width="600" height="122"/><rect class="cov" x="130" y="186" width="600" height="108"/>
+<path class="now" d="M700 52V294"/>
+
+<g class="ev"><path class="dl" d="M263 26V217"/><circle class="red" cx="263" cy="87" r="7"/><circle class="red" cx="263" cy="217" r="7"/><text class="h c" style="fill:#9a3b2f" x="263" y="18">událost (3,5 min)</text></g>
+<g class="as"><rect class="red" x="440" y="144" width="140" height="26" rx="5"/><text class="h c" style="fill:#fff" x="510" y="162">alert po 6,5 min</text></g>
+<g class="an"><rect class="red" x="288" y="265" width="140" height="26" rx="5"/><text class="h c" style="fill:#fff" x="358" y="283">alert po 2,5 min</text></g>
+
+<circle class="run" cx="138" cy="314" r="6"/><text class="m" x="152" y="319">běh pravidla</text><rect class="win" x="262" y="306" width="24" height="16"/><text class="m" x="294" y="319">okno dat</text><rect class="winx" x="382" y="306" width="24" height="16"/><text class="m" x="414" y="319">okno s hledanou událostí</text>
+</svg>
+<button type="button" onclick="this.textContent=this.closest('figure').classList.toggle('paused')?'Přehrát':'Pozastavit'">Pozastavit</button>
+<figcaption>NRT běží každou minutu se zpožděním 2 minuty, a tak stejnou událost zachytí dřív než Scheduled, tady s ukázkovým oknem i intervalem 5 minut a vestavěným zpožděním 5 minut.</figcaption>
+</figure>

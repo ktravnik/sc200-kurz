@@ -1,0 +1,196 @@
+// Lab 11: Stopy v Microsoft 365 (lekce 20)
+//
+// Jak s tím pracovat:
+//  - Podrobné zadání a nápovědy jsou v README.md, řešení v solution/reseni.kql.md.
+//  - Spouštěj vždy jen jeden dotaz, ne celý soubor.
+//  - Kostry jsou v komentáři. Zkopíruj je, smaž // a nahraď ___.
+//  - Data jsou z 2. až 5. 11. 2026. Používej between (datetime(...) .. datetime(...)), ne ago().
+//  - Čas: OfficeActivity, MicrosoftGraphActivityLogs a SigninLogs mají TimeGenerated,
+//    CloudAppEvents a EmailEvents mají Timestamp.
+
+
+// ---------------------------------------------------------------------------
+// ÚKOL 1: Co se v logu běžně děje
+// Tabulka: OfficeActivity
+//
+// OfficeActivity
+// | where TimeGenerated between (datetime(2026-11-02) .. datetime(2026-11-06))
+// | summarize Pocet = ___, Uzivatelu = ___ by OfficeWorkload, Operation
+// | sort by Pocet desc, Operation asc
+
+// Můj dotaz:
+
+
+// Nejvzácnější operace / málo uživatelů na hodně záznamů:
+
+
+// ---------------------------------------------------------------------------
+// ÚKOL 2a: Pravidla schránky, každé nastavení na vlastním řádku
+// Tabulka: OfficeActivity
+//
+// OfficeActivity
+// | where TimeGenerated between (datetime(2026-11-02) .. datetime(2026-11-06))
+// | where Operation in (___)
+// | extend Parametr = parse_json(___)
+// | mv-expand ___
+// | project TimeGenerated, UserId, ClientIP, Nastaveni = tostring(Parametr.___), Hodnota = tostring(Parametr.___)
+
+// Můj dotaz:
+
+
+// Tři rozdíly mezi pravidly:
+
+
+// ---------------------------------------------------------------------------
+// ÚKOL 2b: Stejná operace v CloudAppEvents
+// Sloupce: Timestamp, Ucet, AccountDisplayName, IPAddress, CountryCode, City, UserAgent, ObjectName
+
+// Můj dotaz:
+
+
+// Co je navíc / co chybí:
+
+
+// ---------------------------------------------------------------------------
+// ÚKOL 3a: Pošta, která Tomášovi přišla po vzniku pravidla
+// Tabulka: EmailEvents
+//
+// EmailEvents
+// | where Timestamp between (datetime(2026-11-02 ___) .. datetime(2026-11-06))
+// | where RecipientEmailAddress == "tomas.kral@zelenakancelar.example"
+// | extend SlovoVPredmetu = Subject contains "___" or Subject contains "___" or Subject contains "___"
+// | project Timestamp, SenderFromAddress, Subject, SlovoVPredmetu
+
+// Můj dotaz:
+
+
+// ---------------------------------------------------------------------------
+// ÚKOL 3b: Přístupy k poště
+// Tabulka: OfficeActivity, operace MailItemsAccessed
+// Sloupce: Zaznamu, TomasovaSchranka, ZAdresyUtocnika
+
+// Můj dotaz:
+
+
+// Dvě věty pro vedoucího (co vím / co z logů neplyne):
+
+
+// ---------------------------------------------------------------------------
+// ÚKOL 4a: Stažené soubory podle uživatele
+// Tabulka: OfficeActivity, operace FileDownloaded
+
+// Můj dotaz:
+
+
+// ---------------------------------------------------------------------------
+// ÚKOL 4b: Aspoň 20 souborů za hodinu
+//
+// OfficeActivity
+// | where TimeGenerated between (datetime(2026-11-02) .. datetime(2026-11-06))
+// | where Operation == "___"
+// | summarize Souboru = dcount(___), Prvni = min(___), Posledni = max(___)
+//     by UserId, ClientIP, UserAgent, bin(TimeGenerated, ___)
+// | where Souboru >= ___
+// | extend Trvani = ___ - ___
+
+// Můj dotaz:
+
+
+// ---------------------------------------------------------------------------
+// ÚKOL 4c: Desetiminutová okna. Proč práh 20 nic nenajde?
+
+// Můj dotaz:
+
+
+// Vysvětlení:
+
+
+// ---------------------------------------------------------------------------
+// ÚKOL 5: Kolik stažených souborů vidí i CloudAppEvents
+//
+// let VCloudApp = CloudAppEvents
+// | where Timestamp between (datetime(2026-11-02) .. datetime(2026-11-06))
+// | where ActionType == "___"
+// | distinct ___;
+// OfficeActivity
+// | where TimeGenerated between (datetime(2026-11-02) .. datetime(2026-11-06))
+// | where Operation == "___" and ClientIP == "___"
+// | extend IVCloudApp = SourceFileName in (___)
+// | summarize Souboru = dcount(SourceFileName) by IVCloudApp
+
+// Můj dotaz:
+
+
+// ---------------------------------------------------------------------------
+// ÚKOL 6a: Požadavky na Graph podle cesty
+// Tabulka: MicrosoftGraphActivityLogs
+//
+// MicrosoftGraphActivityLogs
+// | where TimeGenerated between (datetime(2026-11-02) .. datetime(2026-11-06))
+// | extend Cesta = tostring(split(___, "?")[0])
+// | summarize Pozadavku = ___, Uzivatelu = ___ by Cesta
+// | sort by Pozadavku desc, Cesta asc
+
+// Můj dotaz:
+
+
+// ---------------------------------------------------------------------------
+// ÚKOL 6b: Kdo vypisoval uživatele, skupiny a role
+// Sloupce: UserId, AppId, IPAddress, UserAgent, Scopes, Pozadavku, Prvni, Posledni, Bajtu, Kody
+
+// Můj dotaz:
+
+
+// ---------------------------------------------------------------------------
+// ÚKOL 6c: Kolik požadavků skončilo kódem 401 nebo 403
+
+// Můj dotaz:
+
+
+// ---------------------------------------------------------------------------
+// ÚKOL 7a: Čí je UserId z Graph logu
+//
+// let Lide = CloudAppEvents
+// | where Timestamp between (datetime(2026-11-02) .. datetime(2026-11-06))
+// | distinct ___, ___;
+// MicrosoftGraphActivityLogs
+// | where TimeGenerated between (datetime(2026-11-02) .. datetime(2026-11-06))
+// | where IPAddress == "___"
+// | summarize Pozadavku = count() by UserId
+// | join kind=leftouter Lide on $left.___ == $right.___
+// | project UserId, AccountDisplayName, Pozadavku
+
+// Můj dotaz:
+
+
+// ---------------------------------------------------------------------------
+// ÚKOL 7b: Všechna volání tohoto účtu podle AppId, IPAddress, UserAgent, Scopes
+
+// Můj dotaz:
+
+
+// ---------------------------------------------------------------------------
+// ÚKOL 8: Časová osa jedné adresy ze čtyř tabulek
+//
+// let Adresa = "___";
+// let Od = datetime(2026-11-02);
+// let Do = datetime(2026-11-06);
+// union
+//     (SigninLogs
+//     | where TimeGenerated between (Od .. Do) and IPAddress == Adresa
+//     | project Cas = TimeGenerated, Zdroj = "SigninLogs", Ucet = UserPrincipalName, Cin = strcat("přihlášení, kód ", ResultType)),
+//     (___),
+//     (___),
+//     (___)
+// | summarize Prvni = min(Cas), Posledni = max(Cas), Pocet = count() by Zdroj, Ucet, Cin
+// | sort by Prvni asc
+
+// Můj dotaz:
+
+
+// ---------------------------------------------------------------------------
+// ÚKOL 9: karty vyplň v karty-zdroju.md. Dotaz ke kartě B:
+// kolika lidem přišla zpráva od fakturace@zelena-kancelar.example a kam
+// Tabulka: EmailEvents, sloupce DeliveryLocation, Subject, Prijemcu
+
+// Můj dotaz:

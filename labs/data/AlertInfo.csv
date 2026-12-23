@@ -1,0 +1,9 @@
+Timestamp,AlertId,Title,Category,Severity,ServiceSource,DetectionSource,AttackTechniques
+2026-11-02T02:58:00Z,zkbb6fe0f6aabc0721,Password Spray,CredentialAccess,High,Microsoft Entra ID Protection,Microsoft Entra ID Protection,"[""Password Spraying (T1110.003)""]"
+2026-11-02T10:12:00Z,zkd8a75a760cae5e80,Unwanted software was prevented,Malware,Informational,Microsoft Defender for Endpoint,Antivirus,[]
+2026-11-02T19:45:00Z,zk7b29473d96d3ed37,Suspicious inbox manipulation rule,DefenseEvasion,Medium,Microsoft Defender for Cloud Apps,Microsoft Defender for Cloud Apps,"[""Email Hiding Rules (T1564.008)""]"
+2026-11-03T08:52:00Z,zk5160df5ca0a34490,Suspicious PowerShell command line,Execution,High,Microsoft Defender for Endpoint,EDR,"[""PowerShell (T1059.001)""]"
+2026-11-03T09:10:00Z,zk78962be5a605a1b0,Connection to a custom network indicator,CommandAndControl,High,Microsoft Defender for Endpoint,Custom TI,"[""Web Protocols (T1071.001)""]"
+2026-11-04T11:40:00Z,zk5c33cf67b40cb149,Mass download by a single user,Collection,Medium,Microsoft Defender for Cloud Apps,Microsoft Defender for Cloud Apps,"[""Sharepoint (T1213.002)""]"
+2026-11-04T13:31:00Z,zk15e203494acd6f95,Email reported by user as not junk,InitialAccess,Low,Microsoft Defender for Office 365,Defender for Office 365,[]
+2026-11-05T11:05:00Z,zkb7633eeb5e9a6a51,Unfamiliar sign-in properties,InitialAccess,Low,Microsoft Entra ID Protection,Microsoft Entra ID Protection,[]

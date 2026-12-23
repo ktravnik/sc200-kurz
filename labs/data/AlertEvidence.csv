@@ -1,0 +1,17 @@
+Timestamp,AlertId,Title,Severity,ServiceSource,EntityType,EvidenceRole,DeviceName,AccountUpn,RemoteIP,RemoteUrl,FileName,ProcessCommandLine,NetworkMessageId
+2026-11-02T02:58:00Z,zkbb6fe0f6aabc0721,Password Spray,High,Microsoft Entra ID Protection,Ip,Related,,,203.0.113.77,,,,
+2026-11-02T02:58:00Z,zkbb6fe0f6aabc0721,Password Spray,High,Microsoft Entra ID Protection,User,Impacted,,tomas.kral@zelenakancelar.example,,,,,
+2026-11-02T10:12:00Z,zkd8a75a760cae5e80,Unwanted software was prevented,Informational,Microsoft Defender for Endpoint,File,Impacted,zk-nb-12.zelenakancelar.example,,,,lista-prohlizece.exe,,
+2026-11-02T19:45:00Z,zk7b29473d96d3ed37,Suspicious inbox manipulation rule,Medium,Microsoft Defender for Cloud Apps,User,Impacted,,tomas.kral@zelenakancelar.example,,,,,
+2026-11-02T19:45:00Z,zk7b29473d96d3ed37,Suspicious inbox manipulation rule,Medium,Microsoft Defender for Cloud Apps,Ip,Related,,,198.51.100.23,,,,
+2026-11-03T08:52:00Z,zk5160df5ca0a34490,Suspicious PowerShell command line,High,Microsoft Defender for Endpoint,Process,Related,zk-nb-07.zelenakancelar.example,lucie.horakova@zelenakancelar.example,,,powershell.exe,powershell.exe -NoProfile -EncodedCommand ZASTUPNY-TEXT-CVICNY-ZAZNAM-NENI-TO-KOD,
+2026-11-03T08:52:00Z,zk5160df5ca0a34490,Suspicious PowerShell command line,High,Microsoft Defender for Endpoint,File,Related,zk-nb-07.zelenakancelar.example,,,,faktura-2026-1187.docm,,
+2026-11-03T08:52:00Z,zk5160df5ca0a34490,Suspicious PowerShell command line,High,Microsoft Defender for Endpoint,MailMessage,Related,,lucie.horakova@zelenakancelar.example,,,,,676e2ea5-8637-415d-9115-230b325df37b
+2026-11-03T09:10:00Z,zk78962be5a605a1b0,Connection to a custom network indicator,High,Microsoft Defender for Endpoint,Ip,Related,zk-nb-07.zelenakancelar.example,,203.0.113.145,,,,
+2026-11-03T09:10:00Z,zk78962be5a605a1b0,Connection to a custom network indicator,High,Microsoft Defender for Endpoint,Machine,Impacted,zk-nb-07.zelenakancelar.example,,,,,,
+2026-11-04T11:40:00Z,zk5c33cf67b40cb149,Mass download by a single user,Medium,Microsoft Defender for Cloud Apps,User,Impacted,,lucie.horakova@zelenakancelar.example,,,,,
+2026-11-04T11:40:00Z,zk5c33cf67b40cb149,Mass download by a single user,Medium,Microsoft Defender for Cloud Apps,Ip,Related,,,198.51.100.23,,,,
+2026-11-04T11:40:00Z,zk5c33cf67b40cb149,Mass download by a single user,Medium,Microsoft Defender for Cloud Apps,Url,Related,,,,https://zelenakancelar.sharepoint.example/sites/zakazky,,,
+2026-11-04T13:31:00Z,zk15e203494acd6f95,Email reported by user as not junk,Low,Microsoft Defender for Office 365,User,Impacted,,eva.novotna@zelenakancelar.example,,,,,
+2026-11-05T11:05:00Z,zkb7633eeb5e9a6a51,Unfamiliar sign-in properties,Low,Microsoft Entra ID Protection,User,Impacted,,michal.urban@zelenakancelar.example,,,,,
+2026-11-05T11:05:00Z,zkb7633eeb5e9a6a51,Unfamiliar sign-in properties,Low,Microsoft Entra ID Protection,Ip,Related,,,192.0.2.88,,,,

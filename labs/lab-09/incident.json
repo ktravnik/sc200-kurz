@@ -1,0 +1,193 @@
+{
+  "popis": "Smyšlený export fronty incidentů pro lab 09. Struktura je zjednodušená pro výuku, není to formát žádného rozhraní Microsoftu.",
+  "firma": "Zelená kancelář s.r.o.",
+  "exportovano": "2026-11-05T14:00:00Z",
+  "casovePasmo": "UTC",
+  "incidenty": [
+    {
+      "incidentId": 4101,
+      "nazev": "Password spray a pravidlo ve schránce (1 uživatel)",
+      "zavaznost": "High",
+      "stav": "In progress",
+      "prirazeno": "SOC noční směna",
+      "klasifikace": "Not set",
+      "determination": null,
+      "tagy": [],
+      "alerty": [
+        {
+          "alertId": "zkbb6fe0f6aabc0721",
+          "cas": "2026-11-02T02:58:00Z",
+          "nazev": "Password Spray",
+          "zavaznost": "High",
+          "kategorie": "CredentialAccess",
+          "zdroj": "Microsoft Entra ID Protection",
+          "techniky": ["Password Spraying (T1110.003)"]
+        },
+        {
+          "alertId": "zk7b29473d96d3ed37",
+          "cas": "2026-11-02T19:45:00Z",
+          "nazev": "Suspicious inbox manipulation rule",
+          "zavaznost": "Medium",
+          "kategorie": "DefenseEvasion",
+          "zdroj": "Microsoft Defender for Cloud Apps",
+          "techniky": ["Email Hiding Rules (T1564.008)"]
+        }
+      ],
+      "entity": [
+        { "typ": "User", "hodnota": "tomas.kral@zelenakancelar.example", "role": "Impacted" },
+        { "typ": "Ip", "hodnota": "203.0.113.77", "role": "Related" },
+        { "typ": "Ip", "hodnota": "198.51.100.23", "role": "Related" }
+      ],
+      "komentare": [
+        {
+          "cas": "2026-11-02T06:10:00Z",
+          "autor": "SOC noční směna",
+          "text": "Spray z jedné adresy, samá špatná hesla. Nikdo se nepřihlásil. Nechávám otevřené, ale nespěchá to."
+        }
+      ]
+    },
+    {
+      "incidentId": 4102,
+      "nazev": "Nežádoucí program zastaven na zk-nb-12",
+      "zavaznost": "Informational",
+      "stav": "New",
+      "prirazeno": null,
+      "klasifikace": "Not set",
+      "determination": null,
+      "tagy": [],
+      "alerty": [
+        {
+          "alertId": "zkd8a75a760cae5e80",
+          "cas": "2026-11-02T10:12:00Z",
+          "nazev": "Unwanted software was prevented",
+          "zavaznost": "Informational",
+          "kategorie": "Malware",
+          "zdroj": "Microsoft Defender for Endpoint",
+          "techniky": []
+        }
+      ],
+      "entity": [
+        { "typ": "File", "hodnota": "lista-prohlizece.exe", "zarizeni": "zk-nb-12.zelenakancelar.example", "role": "Impacted" }
+      ],
+      "komentare": []
+    },
+    {
+      "incidentId": 4103,
+      "nazev": "Vícekrokový incident na zk-nb-07 (1 uživatel, 1 zařízení)",
+      "zavaznost": "High",
+      "stav": "In progress",
+      "prirazeno": "SOC ranní směna",
+      "klasifikace": "Not set",
+      "determination": null,
+      "tagy": [],
+      "alerty": [
+        {
+          "alertId": "zk5160df5ca0a34490",
+          "cas": "2026-11-03T08:52:00Z",
+          "nazev": "Suspicious PowerShell command line",
+          "zavaznost": "High",
+          "kategorie": "Execution",
+          "zdroj": "Microsoft Defender for Endpoint",
+          "techniky": ["PowerShell (T1059.001)"]
+        },
+        {
+          "alertId": "zk78962be5a605a1b0",
+          "cas": "2026-11-03T09:10:00Z",
+          "nazev": "Connection to a custom network indicator",
+          "zavaznost": "High",
+          "kategorie": "CommandAndControl",
+          "zdroj": "Microsoft Defender for Endpoint",
+          "techniky": ["Web Protocols (T1071.001)"]
+        },
+        {
+          "alertId": "zk5c33cf67b40cb149",
+          "cas": "2026-11-04T11:40:00Z",
+          "nazev": "Mass download by a single user",
+          "zavaznost": "Medium",
+          "kategorie": "Collection",
+          "zdroj": "Microsoft Defender for Cloud Apps",
+          "techniky": ["Sharepoint (T1213.002)"]
+        }
+      ],
+      "entity": [
+        { "typ": "User", "hodnota": "lucie.horakova@zelenakancelar.example", "role": "Impacted" },
+        { "typ": "Machine", "hodnota": "zk-nb-07.zelenakancelar.example", "role": "Impacted" },
+        { "typ": "Process", "hodnota": "powershell.exe", "zarizeni": "zk-nb-07.zelenakancelar.example", "role": "Related" },
+        { "typ": "File", "hodnota": "faktura-2026-1187.docm", "zarizeni": "zk-nb-07.zelenakancelar.example", "role": "Related" },
+        { "typ": "MailMessage", "hodnota": "676e2ea5-8637-415d-9115-230b325df37b", "role": "Related" },
+        { "typ": "Ip", "hodnota": "203.0.113.145", "role": "Related" },
+        { "typ": "Ip", "hodnota": "198.51.100.23", "role": "Related" },
+        { "typ": "Url", "hodnota": "https://zelenakancelar.sharepoint.example/sites/zakazky", "role": "Related" }
+      ],
+      "komentare": [
+        {
+          "cas": "2026-11-04T15:40:00Z",
+          "autor": "Helpdesk",
+          "text": "Heslo účtu lucie.horakova resetováno. Relace jsme neodvolávali. Notebook zůstal v provozu, izolace čeká na rozhodnutí SOC."
+        }
+      ]
+    },
+    {
+      "incidentId": 4104,
+      "nazev": "E-mail nahlášený uživatelem jako nezávadný",
+      "zavaznost": "Low",
+      "stav": "New",
+      "prirazeno": null,
+      "klasifikace": "Not set",
+      "determination": null,
+      "tagy": [],
+      "alerty": [
+        {
+          "alertId": "zk15e203494acd6f95",
+          "cas": "2026-11-04T13:31:00Z",
+          "nazev": "Email reported by user as not junk",
+          "zavaznost": "Low",
+          "kategorie": "InitialAccess",
+          "zdroj": "Microsoft Defender for Office 365",
+          "techniky": []
+        }
+      ],
+      "entity": [
+        { "typ": "User", "hodnota": "eva.novotna@zelenakancelar.example", "role": "Impacted" }
+      ],
+      "komentare": []
+    },
+    {
+      "incidentId": 4105,
+      "nazev": "Neobvyklé vlastnosti přihlášení (1 uživatel)",
+      "zavaznost": "Low",
+      "stav": "New",
+      "prirazeno": null,
+      "klasifikace": "Not set",
+      "determination": null,
+      "tagy": [],
+      "alerty": [
+        {
+          "alertId": "zkb7633eeb5e9a6a51",
+          "cas": "2026-11-05T11:05:00Z",
+          "nazev": "Unfamiliar sign-in properties",
+          "zavaznost": "Low",
+          "kategorie": "InitialAccess",
+          "zdroj": "Microsoft Entra ID Protection",
+          "techniky": []
+        }
+      ],
+      "entity": [
+        { "typ": "User", "hodnota": "michal.urban@zelenakancelar.example", "role": "Impacted" },
+        { "typ": "Ip", "hodnota": "192.0.2.88", "role": "Related" }
+      ],
+      "komentare": [
+        {
+          "cas": "2026-11-05T12:10:00Z",
+          "autor": "Helpdesk",
+          "text": "Ověřeno zpětným voláním na číslo z personálního systému: Michal Urban byl 3. a 4. 11. na služební cestě v Berlíně, cestu potvrzuje i vedoucí. Připojuje se přes VPN do firmy i na domácí router, obě mají výstup v Praze."
+        }
+      ]
+    }
+  ],
+  "kontextFirmy": [
+    "zk-srv-file01 je hlavní souborový server. Jeho odpojení zastaví práci celé firmě.",
+    "svc-zaloha je servisní účet pro zálohování. Lidé se pod ním přihlašovat nemají.",
+    "Správce serverů je Ondřej Beneš (ondrej.benes), pracuje ze zk-nb-06."
+  ]
+}

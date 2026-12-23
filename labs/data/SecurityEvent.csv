@@ -1,0 +1,91 @@
+TimeGenerated,Computer,EventID,Activity,Account,AccountType,TargetUserName,IpAddress,WorkstationName,LogonType,Status,SubStatus
+2026-11-02T00:32:00Z,ZK-SRV-DC01,4624,4624 - An account was successfully logged on.,ZELENAKANCELAR\ZK-NB-04$,Machine,ZK-NB-04$,10.20.1.14,,3,,
+2026-11-02T03:30:54Z,ZK-SRV-DC01,4672,4672 - Special privileges assigned to new logon.,ZELENAKANCELAR\ondrej.benes,User,ondrej.benes,,,,,
+2026-11-02T06:48:41Z,ZK-SRV-DC01,4634,4634 - An account was logged off.,ZELENAKANCELAR\petr.svoboda,User,petr.svoboda,10.20.1.12,ZK-NB-02,3,,
+2026-11-02T07:32:31Z,ZK-SRV-DC01,4624,4624 - An account was successfully logged on.,ZELENAKANCELAR\jana.mala,User,jana.mala,10.20.1.11,ZK-NB-01,3,,
+2026-11-02T07:42:50Z,ZK-SRV-FILE01,4624,4624 - An account was successfully logged on.,ZELENAKANCELAR\michal.urban,User,michal.urban,10.20.1.20,ZK-NB-10,3,,
+2026-11-02T07:45:51Z,ZK-SRV-FILE01,4634,4634 - An account was logged off.,ZELENAKANCELAR\david.jelinek,User,david.jelinek,10.20.1.24,ZK-NB-14,3,,
+2026-11-02T07:47:35Z,ZK-SRV-FILE01,4624,4624 - An account was successfully logged on.,ZELENAKANCELAR\tereza.pokorna,User,tereza.pokorna,10.20.1.21,ZK-NB-11,3,,
+2026-11-02T09:23:59Z,ZK-SRV-DC01,4634,4634 - An account was logged off.,ZELENAKANCELAR\jakub.prochazka,User,jakub.prochazka,10.20.1.19,ZK-NB-09,3,,
+2026-11-02T09:55:57Z,ZK-SRV-FILE01,4624,4624 - An account was successfully logged on.,ZELENAKANCELAR\jana.mala,User,jana.mala,10.20.1.11,ZK-NB-01,3,,
+2026-11-02T10:07:48Z,ZK-SRV-DC01,4624,4624 - An account was successfully logged on.,ZELENAKANCELAR\ZK-NB-16$,Machine,ZK-NB-16$,10.20.1.26,,3,,
+2026-11-02T10:17:50Z,ZK-SRV-DC01,4624,4624 - An account was successfully logged on.,ZELENAKANCELAR\tomas.kral,User,tomas.kral,10.20.1.13,ZK-NB-03,3,,
+2026-11-02T10:44:52Z,ZK-SRV-DC01,4624,4624 - An account was successfully logged on.,ZELENAKANCELAR\ondrej.benes,User,ondrej.benes,10.20.1.16,ZK-NB-06,3,,
+2026-11-02T14:38:02Z,ZK-SRV-DC01,4634,4634 - An account was logged off.,ZELENAKANCELAR\ZK-NB-01$,Machine,ZK-NB-01$,10.20.1.11,,3,,
+2026-11-02T14:48:59Z,ZK-SRV-DC01,4624,4624 - An account was successfully logged on.,ZELENAKANCELAR\radek.fiala,User,radek.fiala,10.20.1.26,ZK-NB-16,3,,
+2026-11-02T15:24:12Z,ZK-SRV-FILE01,4634,4634 - An account was logged off.,ZELENAKANCELAR\michal.urban,User,michal.urban,10.20.1.20,ZK-NB-10,3,,
+2026-11-02T15:40:17Z,ZK-SRV-DC01,4634,4634 - An account was logged off.,ZELENAKANCELAR\tomas.kral,User,tomas.kral,10.20.1.13,ZK-NB-03,3,,
+2026-11-02T15:48:57Z,ZK-SRV-DC01,4624,4624 - An account was successfully logged on.,ZELENAKANCELAR\katerina.vesela,User,katerina.vesela,10.20.1.18,ZK-NB-08,3,,
+2026-11-02T15:53:20Z,ZK-SRV-DC01,4625,4625 - An account failed to log on.,ZELENAKANCELAR\jakub.prochazka,User,jakub.prochazka,10.20.1.19,ZK-NB-09,3,0xc000006d,0xc000006a
+2026-11-02T17:25:23Z,ZK-SRV-DC01,4634,4634 - An account was logged off.,ZELENAKANCELAR\ZK-NB-16$,Machine,ZK-NB-16$,10.20.1.26,,3,,
+2026-11-02T22:29:28Z,ZK-SRV-DC01,4672,4672 - Special privileges assigned to new logon.,ZELENAKANCELAR\ondrej.benes,User,ondrej.benes,,,,,
+2026-11-03T07:18:27Z,ZK-SRV-DC01,4624,4624 - An account was successfully logged on.,ZELENAKANCELAR\martin.dvorak,User,martin.dvorak,10.20.1.15,ZK-NB-05,3,,
+2026-11-03T07:22:11Z,ZK-SRV-FILE01,4634,4634 - An account was logged off.,ZELENAKANCELAR\petr.svoboda,User,petr.svoboda,10.20.1.12,ZK-NB-02,3,,
+2026-11-03T07:30:26Z,ZK-SRV-DC01,4624,4624 - An account was successfully logged on.,ZELENAKANCELAR\hana.ruzickova,User,hana.ruzickova,10.20.1.25,ZK-NB-15,3,,
+2026-11-03T07:34:51Z,ZK-SRV-DC01,4634,4634 - An account was logged off.,ZELENAKANCELAR\tomas.kral,User,tomas.kral,10.20.1.13,ZK-NB-03,3,,
+2026-11-03T07:58:12Z,ZK-SRV-DC01,4624,4624 - An account was successfully logged on.,ZELENAKANCELAR\lucie.horakova,User,lucie.horakova,10.20.1.17,ZK-NB-07,3,,
+2026-11-03T08:39:36Z,ZK-SRV-DC01,4624,4624 - An account was successfully logged on.,ZELENAKANCELAR\martin.dvorak,User,martin.dvorak,10.20.1.15,ZK-NB-05,3,,
+2026-11-03T08:41:37Z,ZK-SRV-DC01,4634,4634 - An account was logged off.,ZELENAKANCELAR\petr.svoboda,User,petr.svoboda,10.20.1.12,ZK-NB-02,3,,
+2026-11-03T09:53:59Z,ZK-SRV-DC01,4634,4634 - An account was logged off.,ZELENAKANCELAR\ZK-NB-08$,Machine,ZK-NB-08$,10.20.1.18,,3,,
+2026-11-03T10:54:47Z,ZK-SRV-DC01,4672,4672 - Special privileges assigned to new logon.,ZELENAKANCELAR\ondrej.benes,User,ondrej.benes,,,,,
+2026-11-03T12:28:42Z,ZK-SRV-DC01,4624,4624 - An account was successfully logged on.,ZELENAKANCELAR\martin.dvorak,User,martin.dvorak,10.20.1.15,ZK-NB-05,3,,
+2026-11-03T12:40:35Z,ZK-SRV-FILE01,4624,4624 - An account was successfully logged on.,ZELENAKANCELAR\petr.svoboda,User,petr.svoboda,10.20.1.12,ZK-NB-02,3,,
+2026-11-03T12:48:39Z,ZK-SRV-DC01,4634,4634 - An account was logged off.,ZELENAKANCELAR\katerina.vesela,User,katerina.vesela,10.20.1.18,ZK-NB-08,3,,
+2026-11-03T14:35:30Z,ZK-SRV-FILE01,4624,4624 - An account was successfully logged on.,ZELENAKANCELAR\alena.kucerova,User,alena.kucerova,10.20.1.23,ZK-NB-13,3,,
+2026-11-03T14:52:37Z,ZK-SRV-DC01,4625,4625 - An account failed to log on.,ZELENAKANCELAR\filip.marek,User,filip.marek,10.20.1.22,ZK-NB-12,3,0xc000006d,0xc000006a
+2026-11-03T15:17:30Z,ZK-SRV-FILE01,4624,4624 - An account was successfully logged on.,ZELENAKANCELAR\tereza.pokorna,User,tereza.pokorna,10.20.1.21,ZK-NB-11,3,,
+2026-11-04T02:12:25Z,ZK-SRV-DC01,4634,4634 - An account was logged off.,ZELENAKANCELAR\ZK-NB-13$,Machine,ZK-NB-13$,10.20.1.23,,3,,
+2026-11-04T04:09:47Z,ZK-SRV-DC01,4634,4634 - An account was logged off.,ZELENAKANCELAR\ZK-NB-16$,Machine,ZK-NB-16$,10.20.1.26,,3,,
+2026-11-04T05:28:37Z,ZK-SRV-DC01,4634,4634 - An account was logged off.,ZELENAKANCELAR\ZK-NB-13$,Machine,ZK-NB-13$,10.20.1.23,,3,,
+2026-11-04T05:55:11Z,ZK-SRV-DC01,4672,4672 - Special privileges assigned to new logon.,ZELENAKANCELAR\ondrej.benes,User,ondrej.benes,,,,,
+2026-11-04T06:30:03Z,ZK-SRV-DC01,4624,4624 - An account was successfully logged on.,ZELENAKANCELAR\ZK-NB-12$,Machine,ZK-NB-12$,10.20.1.22,,3,,
+2026-11-04T06:31:46Z,ZK-SRV-DC01,4624,4624 - An account was successfully logged on.,ZELENAKANCELAR\alena.kucerova,User,alena.kucerova,10.20.1.23,ZK-NB-13,3,,
+2026-11-04T09:41:48Z,ZK-SRV-FILE01,4624,4624 - An account was successfully logged on.,ZELENAKANCELAR\michal.urban,User,michal.urban,10.20.1.20,ZK-NB-10,3,,
+2026-11-04T09:48:00Z,ZK-SRV-FILE01,4625,4625 - An account failed to log on.,ZELENAKANCELAR\svc-zaloha,User,svc-zaloha,10.20.1.17,ZK-NB-07,3,0xc000006d,0xc000006a
+2026-11-04T09:48:38Z,ZK-SRV-FILE01,4625,4625 - An account failed to log on.,ZELENAKANCELAR\svc-zaloha,User,svc-zaloha,10.20.1.17,ZK-NB-07,3,0xc000006d,0xc000006a
+2026-11-04T09:49:16Z,ZK-SRV-FILE01,4625,4625 - An account failed to log on.,ZELENAKANCELAR\svc-zaloha,User,svc-zaloha,10.20.1.17,ZK-NB-07,3,0xc000006d,0xc000006a
+2026-11-04T09:49:54Z,ZK-SRV-FILE01,4625,4625 - An account failed to log on.,ZELENAKANCELAR\svc-zaloha,User,svc-zaloha,10.20.1.17,ZK-NB-07,3,0xc000006d,0xc000006a
+2026-11-04T09:50:32Z,ZK-SRV-FILE01,4625,4625 - An account failed to log on.,ZELENAKANCELAR\svc-zaloha,User,svc-zaloha,10.20.1.17,ZK-NB-07,3,0xc000006d,0xc000006a
+2026-11-04T09:51:10Z,ZK-SRV-FILE01,4625,4625 - An account failed to log on.,ZELENAKANCELAR\svc-zaloha,User,svc-zaloha,10.20.1.17,ZK-NB-07,3,0xc000006d,0xc000006a
+2026-11-04T09:51:48Z,ZK-SRV-FILE01,4625,4625 - An account failed to log on.,ZELENAKANCELAR\svc-zaloha,User,svc-zaloha,10.20.1.17,ZK-NB-07,3,0xc000006d,0xc000006a
+2026-11-04T09:52:26Z,ZK-SRV-FILE01,4625,4625 - An account failed to log on.,ZELENAKANCELAR\svc-zaloha,User,svc-zaloha,10.20.1.17,ZK-NB-07,3,0xc000006d,0xc000006a
+2026-11-04T09:53:04Z,ZK-SRV-FILE01,4625,4625 - An account failed to log on.,ZELENAKANCELAR\svc-zaloha,User,svc-zaloha,10.20.1.17,ZK-NB-07,3,0xc000006d,0xc000006a
+2026-11-04T09:53:42Z,ZK-SRV-FILE01,4625,4625 - An account failed to log on.,ZELENAKANCELAR\svc-zaloha,User,svc-zaloha,10.20.1.17,ZK-NB-07,3,0xc000006d,0xc000006a
+2026-11-04T09:54:20Z,ZK-SRV-FILE01,4625,4625 - An account failed to log on.,ZELENAKANCELAR\svc-zaloha,User,svc-zaloha,10.20.1.17,ZK-NB-07,3,0xc000006d,0xc000006a
+2026-11-04T09:54:58Z,ZK-SRV-FILE01,4625,4625 - An account failed to log on.,ZELENAKANCELAR\svc-zaloha,User,svc-zaloha,10.20.1.17,ZK-NB-07,3,0xc000006d,0xc000006a
+2026-11-04T09:55:36Z,ZK-SRV-FILE01,4625,4625 - An account failed to log on.,ZELENAKANCELAR\svc-zaloha,User,svc-zaloha,10.20.1.17,ZK-NB-07,3,0xc000006d,0xc000006a
+2026-11-04T09:56:14Z,ZK-SRV-FILE01,4625,4625 - An account failed to log on.,ZELENAKANCELAR\svc-zaloha,User,svc-zaloha,10.20.1.17,ZK-NB-07,3,0xc000006d,0xc000006a
+2026-11-04T09:56:52Z,ZK-SRV-FILE01,4625,4625 - An account failed to log on.,ZELENAKANCELAR\svc-zaloha,User,svc-zaloha,10.20.1.17,ZK-NB-07,3,0xc000006d,0xc000006a
+2026-11-04T09:57:30Z,ZK-SRV-FILE01,4625,4625 - An account failed to log on.,ZELENAKANCELAR\svc-zaloha,User,svc-zaloha,10.20.1.17,ZK-NB-07,3,0xc000006d,0xc000006a
+2026-11-04T10:12:09Z,ZK-SRV-FILE01,4624,4624 - An account was successfully logged on.,ZELENAKANCELAR\svc-zaloha,User,svc-zaloha,10.20.1.17,ZK-NB-07,10,,
+2026-11-04T10:12:10Z,ZK-SRV-FILE01,4672,4672 - Special privileges assigned to new logon.,ZELENAKANCELAR\svc-zaloha,User,svc-zaloha,,,,,
+2026-11-04T10:46:14Z,ZK-SRV-DC01,4624,4624 - An account was successfully logged on.,ZELENAKANCELAR\hana.ruzickova,User,hana.ruzickova,10.20.1.25,ZK-NB-15,3,,
+2026-11-04T11:06:04Z,ZK-SRV-DC01,4625,4625 - An account failed to log on.,ZELENAKANCELAR\martin.dvorak,User,martin.dvorak,10.20.1.15,ZK-NB-05,3,0xc000006d,0xc000006a
+2026-11-04T11:20:37Z,ZK-SRV-FILE01,4634,4634 - An account was logged off.,ZELENAKANCELAR\alena.kucerova,User,alena.kucerova,10.20.1.23,ZK-NB-13,3,,
+2026-11-04T12:10:28Z,ZK-SRV-DC01,4625,4625 - An account failed to log on.,ZELENAKANCELAR\alena.kucerova,User,alena.kucerova,10.20.1.23,ZK-NB-13,3,0xc000006d,0xc000006a
+2026-11-04T12:41:22Z,ZK-SRV-DC01,4634,4634 - An account was logged off.,ZELENAKANCELAR\ZK-NB-16$,Machine,ZK-NB-16$,10.20.1.26,,3,,
+2026-11-04T12:46:33Z,ZK-SRV-FILE01,4624,4624 - An account was successfully logged on.,ZELENAKANCELAR\tereza.pokorna,User,tereza.pokorna,10.20.1.21,ZK-NB-11,3,,
+2026-11-04T13:36:31Z,ZK-SRV-FILE01,4634,4634 - An account was logged off.,ZELENAKANCELAR\petr.svoboda,User,petr.svoboda,10.20.1.12,ZK-NB-02,3,,
+2026-11-04T13:44:47Z,ZK-SRV-DC01,4624,4624 - An account was successfully logged on.,ZELENAKANCELAR\ZK-NB-05$,Machine,ZK-NB-05$,10.20.1.15,,3,,
+2026-11-04T14:13:40Z,ZK-SRV-FILE01,4624,4624 - An account was successfully logged on.,ZELENAKANCELAR\tereza.pokorna,User,tereza.pokorna,10.20.1.21,ZK-NB-11,3,,
+2026-11-04T14:28:53Z,ZK-SRV-FILE01,4624,4624 - An account was successfully logged on.,ZELENAKANCELAR\petr.svoboda,User,petr.svoboda,10.20.1.12,ZK-NB-02,3,,
+2026-11-04T15:52:19Z,ZK-SRV-FILE01,4624,4624 - An account was successfully logged on.,ZELENAKANCELAR\filip.marek,User,filip.marek,10.20.1.22,ZK-NB-12,3,,
+2026-11-04T23:09:19Z,ZK-SRV-DC01,4624,4624 - An account was successfully logged on.,ZELENAKANCELAR\ZK-NB-09$,Machine,ZK-NB-09$,10.20.1.19,,3,,
+2026-11-04T23:34:27Z,ZK-SRV-DC01,4624,4624 - An account was successfully logged on.,ZELENAKANCELAR\ZK-NB-06$,Machine,ZK-NB-06$,10.20.1.16,,3,,
+2026-11-05T00:17:25Z,ZK-SRV-DC01,4624,4624 - An account was successfully logged on.,ZELENAKANCELAR\ZK-NB-11$,Machine,ZK-NB-11$,10.20.1.21,,3,,
+2026-11-05T01:02:33Z,ZK-SRV-DC01,4672,4672 - Special privileges assigned to new logon.,ZELENAKANCELAR\ondrej.benes,User,ondrej.benes,,,,,
+2026-11-05T03:55:13Z,ZK-SRV-DC01,4624,4624 - An account was successfully logged on.,ZELENAKANCELAR\ZK-NB-11$,Machine,ZK-NB-11$,10.20.1.21,,3,,
+2026-11-05T06:37:31Z,ZK-SRV-DC01,4624,4624 - An account was successfully logged on.,ZELENAKANCELAR\katerina.vesela,User,katerina.vesela,10.20.1.18,ZK-NB-08,3,,
+2026-11-05T07:16:36Z,ZK-SRV-FILE01,4624,4624 - An account was successfully logged on.,ZELENAKANCELAR\petr.svoboda,User,petr.svoboda,10.20.1.12,ZK-NB-02,3,,
+2026-11-05T07:30:18Z,ZK-SRV-DC01,4634,4634 - An account was logged off.,ZELENAKANCELAR\ZK-NB-04$,Machine,ZK-NB-04$,10.20.1.14,,3,,
+2026-11-05T08:38:18Z,ZK-SRV-DC01,4634,4634 - An account was logged off.,ZELENAKANCELAR\lucie.horakova,User,lucie.horakova,10.20.1.17,ZK-NB-07,3,,
+2026-11-05T09:33:49Z,ZK-SRV-FILE01,4634,4634 - An account was logged off.,ZELENAKANCELAR\jakub.prochazka,User,jakub.prochazka,10.20.1.19,ZK-NB-09,3,,
+2026-11-05T09:49:03Z,ZK-SRV-FILE01,4624,4624 - An account was successfully logged on.,ZELENAKANCELAR\lucie.horakova,User,lucie.horakova,10.20.1.17,ZK-NB-07,3,,
+2026-11-05T11:30:37Z,ZK-SRV-FILE01,4634,4634 - An account was logged off.,ZELENAKANCELAR\tomas.kral,User,tomas.kral,10.20.1.13,ZK-NB-03,3,,
+2026-11-05T12:06:32Z,ZK-SRV-DC01,4625,4625 - An account failed to log on.,ZELENAKANCELAR\petr.svoboda,User,petr.svoboda,10.20.1.12,ZK-NB-02,3,0xc000006d,0xc000006a
+2026-11-05T13:13:09Z,ZK-SRV-DC01,4624,4624 - An account was successfully logged on.,ZELENAKANCELAR\ZK-NB-16$,Machine,ZK-NB-16$,10.20.1.26,,3,,
+2026-11-05T14:20:11Z,ZK-SRV-DC01,4625,4625 - An account failed to log on.,ZELENAKANCELAR\hana.ruzickova,User,hana.ruzickova,10.20.1.25,ZK-NB-15,3,0xc000006d,0xc000006a
+2026-11-05T20:16:02Z,ZK-SRV-DC01,4672,4672 - Special privileges assigned to new logon.,ZELENAKANCELAR\ondrej.benes,User,ondrej.benes,,,,,
+2026-11-05T21:27:28Z,ZK-SRV-DC01,4624,4624 - An account was successfully logged on.,ZELENAKANCELAR\ZK-NB-04$,Machine,ZK-NB-04$,10.20.1.14,,3,,
+2026-11-05T22:58:22Z,ZK-SRV-DC01,4634,4634 - An account was logged off.,ZELENAKANCELAR\ZK-NB-16$,Machine,ZK-NB-16$,10.20.1.26,,3,,
+2026-11-05T23:47:09Z,ZK-SRV-DC01,4672,4672 - Special privileges assigned to new logon.,ZELENAKANCELAR\ondrej.benes,User,ondrej.benes,,,,,

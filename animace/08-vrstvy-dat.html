@@ -1,0 +1,60 @@
+<figure class="anim" id="anim-08">
+<style>
+#anim-08{background:#fffdf8;text-align:center}
+#anim-08 svg{display:block;width:100%;height:auto;margin:0 auto .5rem;font-family:"Source Sans 3","Segoe UI",Arial,sans-serif;font-size:14px}
+#anim-08 text{fill:#2b2620}
+#anim-08 .h{font-weight:700}
+#anim-08 .t{font-weight:700;font-size:16px}
+#anim-08 .m{fill:#5f564b}
+#anim-08 .c{text-anchor:middle}
+#anim-08 .e{text-anchor:end}
+#anim-08 .src{fill:#fff;stroke:#b9af9f;stroke-width:2}
+#anim-08 .hot{fill:#f6e3dd;stroke:#9a3b2f;stroke-width:2}
+#anim-08 .cold{fill:#e4eef6;stroke:#1f4e79;stroke-width:2}
+#anim-08 .trk{fill:#fffdf8;stroke:#b9af9f}
+#anim-08 .bh{fill:#9a3b2f}
+#anim-08 .bc{fill:#1f4e79}
+#anim-08 .pipe{fill:none;stroke:#d9d0c0;stroke-width:12}
+#anim-08 .grow{transform-box:fill-box;transform-origin:left center}
+#anim-08 button{font:inherit;font-size:.85rem;padding:.25rem .8rem;border:1px solid #1f4e79;border-radius:6px;background:#fffdf8;color:#1f4e79;cursor:pointer}
+#anim-08 .fx{animation:k08-fx 2.4s linear infinite}
+#anim-08 .fy{animation:k08-fy 2.4s linear infinite}
+#anim-08 .gh{animation:k08-gh 12s linear infinite}
+#anim-08 .gc{animation:k08-gc 12s linear infinite}
+#anim-08 .lh{animation:k08-lh 12s infinite}
+#anim-08 .lc{animation:k08-lc 12s infinite}
+@keyframes k08-fx{from{transform:translateX(0)}to{transform:translateX(24px)}}
+@keyframes k08-fy{from{transform:translateY(0)}to{transform:translateY(18px)}}
+@keyframes k08-gh{0%,8%{opacity:1;transform:scaleX(0)}20%,95%{opacity:1;transform:scaleX(1)}100%{opacity:0;transform:scaleX(1)}}
+@keyframes k08-gc{0%,8%{opacity:1;transform:scaleX(0)}80%,95%{opacity:1;transform:scaleX(1)}100%{opacity:0;transform:scaleX(1)}}
+@keyframes k08-lh{0%,18%{opacity:0}23%,95%{opacity:1}100%{opacity:0}}
+@keyframes k08-lc{0%,76%{opacity:0}81%,95%{opacity:1}100%{opacity:0}}
+#anim-08.paused svg *{animation-play-state:paused!important}
+@media print{#anim-08 svg *{animation:none!important}#anim-08 button{display:none}}
+@media (prefers-reduced-motion:reduce){#anim-08 svg *{animation:none!important}#anim-08 button{display:none}}
+</style>
+<svg viewBox="0 0 720 332" role="img" aria-label="Primární logy tečou do vrstvy Analytics s retencí až dva roky a zrcadlí se do Data lake, sekundární logy jdou rovnou do Data lake s retencí až dvanáct let.">
+<defs><clipPath id="anim-08-c1"><rect x="166" y="60" width="72" height="50"/></clipPath><clipPath id="anim-08-c2"><rect x="166" y="230" width="72" height="50"/></clipPath><clipPath id="anim-08-c3"><rect x="440" y="133" width="60" height="58"/></clipPath></defs>
+<path class="pipe" d="M166 84H238M166 256H238M470 133V191"/>
+<g clip-path="url(#anim-08-c1)"><g class="fx bh"><circle cx="154" cy="84" r="5"/><circle cx="178" cy="84" r="5"/><circle cx="202" cy="84" r="5"/><circle cx="226" cy="84" r="5"/></g></g>
+<g clip-path="url(#anim-08-c2)"><g class="fx bc"><circle cx="154" cy="256" r="5"/><circle cx="178" cy="256" r="5"/><circle cx="202" cy="256" r="5"/><circle cx="226" cy="256" r="5"/></g></g>
+<g clip-path="url(#anim-08-c3)"><g class="fy bh"><circle cx="470" cy="126" r="5"/><circle cx="470" cy="144" r="5"/><circle cx="470" cy="162" r="5"/><circle cx="470" cy="180" r="5"/></g></g>
+<text x="488" y="167">zrcadlení do lake</text>
+
+<rect class="src" x="14" y="46" width="152" height="76" rx="8"/><text class="h c" x="90" y="70">Primární data</text><text class="m c" x="90" y="91">EDR, autentizace,</text><text class="m c" x="90" y="110">audit cloudu</text>
+<rect class="src" x="14" y="218" width="152" height="76" rx="8"/><text class="h c" x="90" y="242">Sekundární data</text><text class="m c" x="90" y="263">firewall, proxy,</text><text class="m c" x="90" y="282">NetFlow, IoT</text>
+
+<rect class="hot" x="238" y="14" width="470" height="119" rx="8"/>
+<text class="t" x="254" y="40">Analytics („hot“)</text><text x="254" y="63">alerty, hunting, workbooky</text>
+<rect class="trk" x="254" y="86" width="440" height="16"/><rect class="bh grow gh" x="254" y="86" width="73" height="16"/>
+<text class="h lh" x="338" y="99">30 dní až 2 roky</text><text class="m" x="254" y="122">retence na stejném měřítku jako dole</text>
+
+<rect class="cold" x="238" y="191" width="470" height="130" rx="8"/>
+<text class="t" x="254" y="217">Data lake („cold“)</text><text x="254" y="240">levné dlouhodobé uložení, pomalejší dotazy</text>
+<rect class="trk" x="254" y="274" width="440" height="16"/><rect class="bc grow gc" x="254" y="274" width="440" height="16"/>
+<text class="m" x="254" y="264">celková retence</text><text class="h e lc" x="694" y="264">až 12 let</text>
+<path d="M327 290V296M694 290V296" stroke="#5f564b"/><text class="m" x="254" y="311">0</text><text class="m c" x="327" y="311">2 roky</text><text class="m e" x="694" y="311">12 let</text>
+</svg>
+<button type="button" onclick="this.textContent=this.closest('figure').classList.toggle('paused')?'Přehrát':'Pozastavit'">Pozastavit</button>
+<figcaption>Analytics slouží k detekci a lovu s retencí nejvýš 2 roky, Data lake levně drží data až 12 let.</figcaption>
+</figure>

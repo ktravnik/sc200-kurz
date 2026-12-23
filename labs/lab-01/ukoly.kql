@@ -1,0 +1,102 @@
+// Lab 01: KQL základy
+// Podrobné zadání a nápovědy jsou v README.md, řešení v solution/reseni.kql.md.
+//
+// Jak na to:
+//   Offline: dotaz napiš sem, zkopíruj ho do pískoviště ve hře a spusť.
+//   Online:  nad dotaz vlož blok let příslušné tabulky z labs/data/data.kql,
+//            mezi ];  a dotazem nenechávej prázdný řádek.
+//
+// Celé období (v SigninLogs se časový sloupec jmenuje TimeGenerated, jinde Timestamp):
+//   | where Timestamp between (datetime(2026-11-02 00:00:00) .. datetime(2026-11-05 23:59:59))
+
+
+// ===== ROZCVIČKA =====
+
+// Úkol 1 | EmailEvents | where, count
+// Kolik řádků má tabulka za 3. listopadu 2026?
+// Sem napiš dotaz:
+
+
+
+// Úkol 2 | EmailEvents | where, project, sort
+// E-maily za celé období, které nemají DeliveryAction "Delivered".
+// Sloupce: Timestamp, SenderFromAddress, RecipientEmailAddress, DeliveryAction, ThreatTypes
+// Pořadí: od nejstaršího
+// Sem napiš dotaz:
+
+
+
+// Úkol 3 | SigninLogs | where, top, project
+// Pět nejnovějších přihlášení za celé období.
+// Sloupce: TimeGenerated, UserPrincipalName, IPAddress, Location, ResultType
+// Sem napiš dotaz:
+
+
+
+// Úkol 4 | DeviceProcessEvents | where, extend, project, sort
+// Spuštění powershell.exe za celé období, bez ohledu na velikost písmen.
+// Nový sloupec MistniCas = UTC plus jedna hodina
+// Sloupce: MistniCas, DeviceName, AccountName, InitiatingProcessFileName, ProcessCommandLine
+// Pořadí: od nejstaršího
+// Sem napiš dotaz:
+
+
+
+// ===== POČÍTÁNÍ =====
+
+// Úkol 5 | EmailEvents | where, summarize, sort
+// Počet e-mailů pro každou kombinaci EmailDirection a DeliveryAction za celé období.
+// Sloupce: EmailDirection, DeliveryAction, Pocet
+// Pořadí: od nejvyššího počtu
+// Sem napiš dotaz:
+
+
+
+// Úkol 6 | SigninLogs | where, summarize, top
+// Tři IP adresy s nejvíce neúspěšnými přihlášeními za celé období.
+// Úspěch má ResultType "0" (je to text, proto uvozovky).
+// Sloupce: IPAddress, Neuspesne
+// Sem napiš dotaz:
+
+
+
+// Úkol 7 | SigninLogs | where, summarize, bin, sort
+// Neúspěšná přihlášení po hodinách za celé období, jako časová osa.
+// Sloupce: Hodina, Neuspesne
+// Sem napiš dotaz:
+
+// Vyčnívá hodina:
+
+
+// ===== LOV =====
+
+// Úkol 8 | SigninLogs | where, summarize, where
+// IP adresy, ze kterých se neúspěšně přihlašovalo aspoň 5 různých účtů.
+// Sloupce: IPAddress, Pokusy, Ucty, Poprve, Naposledy
+// Sem napiš dotaz:
+
+
+
+// Úkol 9 | DeviceProcessEvents | where, summarize, sort
+// Procesy, které spustil winword.exe za celé období, od nejvzácnějšího.
+// Sloupce: FileName, Pocet, Zarizeni
+// Sem napiš dotaz:
+
+// Co stojí za prověření a proč:
+
+
+// Úkol 10a | SigninLogs | where, extend, summarize, project
+// IP adresy s aspoň 10 neúspěchy a zároveň aspoň jedním úspěchem za celé období.
+// Sloupce: IPAddress, Pokusy, Neuspesne, Uspesne, Ucty
+// Sem napiš dotaz:
+
+
+
+// Úkol 10b | SigninLogs | where, project
+// Který účet se z adresy z úkolu 10a přihlásil úspěšně?
+// Sloupce: TimeGenerated, UserPrincipalName, AppDisplayName, AuthenticationRequirement
+// Sem napiš dotaz:
+
+
+
+// Moje shrnutí jednou větou (co se stalo 2. 11. mezi 02:00 a 03:00 UTC):

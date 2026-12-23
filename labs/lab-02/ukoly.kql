@@ -1,0 +1,157 @@
+// Lab 02: KQL join, let a parsování (lekce 03)
+//
+// Jak s tím pracovat:
+//  - Pod každý úkol napiš svůj dotaz. Spouštěj vždy jen jeden, ne celý soubor.
+//  - Data jsou z 2. až 5. 11. 2026. Používej between (datetime(...) .. datetime(...)), ne ago().
+//  - Každý let ukonči středníkem. Uvnitř jednoho dotazu nenechávej prázdný řádek.
+//  - Kostry jsou v komentáři. Zkopíruj je, smaž // a nahraď ___.
+//  - Nápovědy jsou v README.md, řešení v solution/reseni.kql.md.
+
+
+// ---------------------------------------------------------------------------
+// ÚKOL 1: let
+// Tabulka: SigninLogs
+// Ulož začátek období, konec období a adresu 203.0.113.77 do tří let.
+// Pro každý ResultType spočítej Pokusy, Ucty (různé účty), Prvni a Posledni čas.
+//
+// let Zacatek = datetime(2026-11-02);
+// let Konec = datetime(___);
+// let PodezrelaIP = "___";
+// SigninLogs
+// | where TimeGenerated between (Zacatek .. Konec)
+// | where ___
+// | summarize ___ by ResultType
+
+// Můj dotaz:
+
+
+// Co jsem zjistil:
+
+
+// ---------------------------------------------------------------------------
+// ÚKOL 2: join (inner, innerunique, leftanti)
+// Tabulka: SigninLogs, použitá dvakrát
+// Vlevo:  neúspěšná přihlášení z 203.0.113.77   -> NeuspechCas, UserPrincipalName
+// Vpravo: úspěšná přihlášení z 198.51.100.23    -> UspechCas, UserPrincipalName
+//
+// let Neuspechy = SigninLogs
+//     | where TimeGenerated between (___ .. ___)
+//     | where IPAddress == "203.0.113.77" and ResultType != "0"
+//     | project NeuspechCas = TimeGenerated, UserPrincipalName;
+// let Uspechy = ___;
+// Neuspechy
+// | join kind=___ (Uspechy) on ___
+
+// 2a: kind=inner. Můj odhad počtu řádků PŘED spuštěním:
+// Můj dotaz:
+
+
+// 2b: stejný dotaz bez kind. Můj odhad:
+// Můj dotaz:
+
+
+// 2c: kind=leftanti, pak spočítej Pokusy podle UserPrincipalName. Můj odhad:
+// Můj dotaz:
+
+
+// Proč se počty liší:
+
+
+// ---------------------------------------------------------------------------
+// ÚKOL 3: union
+// Tabulky: CommonSecurityLog, SigninLogs, Syslog
+// Najdi události s adresou 203.0.113.77 ve všech třech tabulkách.
+// Každé větvi dej sloupce TimeGenerated, Zdroj a Detail.
+// Nakonec spočítej Udalosti, Prvni a Posledni podle sloupce Zdroj.
+//
+// union
+//     (CommonSecurityLog
+//     | where ___
+//     | project TimeGenerated, Zdroj = "Firewall", Detail = ___),
+//     (SigninLogs | ___),
+//     (Syslog | ___)
+// | summarize ___ by Zdroj
+// | sort by Prvni asc
+
+// Můj dotaz:
+
+
+// V jakém pořadí se věci staly:
+
+
+// ---------------------------------------------------------------------------
+// ÚKOL 4: parse
+// Tabulka: Syslog, jen ProcessName == "sshd"
+// Vzorová zpráva: Failed password for root from 203.0.113.77 port 40000 ssh2
+//
+// 4a: Pomocí parse vytáhni Cil, Ip a Port (int).
+//     Spočítej všechny řádky (Radky) a ty, které se nerozebraly (Nerozebrane).
+// Můj dotaz:
+
+
+// 4b: Použij parse-where. Odděl text "invalid user " od jména účtu
+//     a spočítej Pokusy podle účtu.
+// Můj dotaz:
+
+
+// ---------------------------------------------------------------------------
+// ÚKOL 5: parse_json
+// Tabulka: OfficeActivity, jen Operation == "New-InboxRule"
+// Sloupec Parameters je text s polem JSON. Vytáhni z něj:
+//   Pravidlo      = hodnota (Value) prvního parametru
+//   DruhyParametr = jméno (Name) druhého parametru
+//   Slozka        = hodnota (Value) třetího parametru
+// Ukaž i TimeGenerated, UserId a ClientIP.
+
+// Můj dotaz:
+
+
+// Které pravidlo je podezřelé a proč:
+
+
+// ---------------------------------------------------------------------------
+// ÚKOL 6: mv-expand
+//
+// 6a: Stejná data jako úkol 5. Rozbal parametry na řádky a najdi MoveToFolder
+//     podle jména, ne podle pozice.
+// Můj dotaz:
+
+
+// 6b: Tabulka AlertInfo. Rozbal AttackTechniques, jedna technika na řádek.
+//     Výstrah je 8. Kolik řádků vyšlo a kdo chybí?
+// Můj dotaz:
+
+
+// ---------------------------------------------------------------------------
+// ÚKOL 7: arg_max
+// Tabulka: SigninLogs
+//
+// 7a: Poslední záznam účtů tomas.kral@zelenakancelar.example
+//     a lucie.horakova@zelenakancelar.example: čas, IPAddress, Location, ResultType.
+// Můj dotaz:
+
+
+// 7b: Totéž pro všechny účty, ale jen ze záznamů s RiskLevelDuringSignIn == "high".
+// Můj dotaz:
+
+
+// Proč se 7a a 7b liší:
+
+
+// ---------------------------------------------------------------------------
+// ÚKOL 8: časové okno
+// Tabulky: UrlClickEvents, DeviceProcessEvents
+// Vezmi kliknutí, kde IsClickedThrough == true. Najdi procesy stejného uživatele
+// (AccountUpn) spuštěné do 30 minut po kliknutí. Ukaž i dobu od kliknutí.
+//
+// let Okno = 30m;
+// let Kliknuti = ___;
+// let Procesy = ___;
+// Kliknuti
+// | join kind=inner (Procesy) on ___
+// | where ProcesCas between (___ .. (___ + Okno))
+
+// Můj dotaz:
+
+
+// Co se změní s oknem 10m:

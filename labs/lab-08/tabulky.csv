@@ -1,0 +1,11 @@
+Tabulka,Zdroj,MBzaDen,UctovanyIngest,PravidloVSentinelu,Pozadavek
+SigninLogs,Microsoft Entra ID,1200,ano,ano: password spray,Audit chce přihlášení dohledat rok zpět.
+SecurityEvent,Windows servery,4200,ano,ano: brute force na jeden účet,Vyšetřování se vrací nejvýš 180 dnů zpět.
+CommonSecurityLog,Firewall (CEF),18000,ano,ne: nečte ji ani threat intelligence pravidlo,Směrnice firmy žádá logy z firewallu 2 roky. Hledá se v nich jen při incidentu.
+Syslog,Linuxový webový server,2400,ano,ano: neúspěšná SSH přihlášení,Stačí 90 dnů.
+OfficeActivity,Exchange Online a SharePoint,900,ne,ano: podezřelé pravidlo ve schránce,Audit chce aktivitu dohledat rok zpět.
+MicrosoftGraphActivityLogs,Microsoft Graph API,3600,ano,ne,Jen dohledání po incidentu. Nejvýš 180 dnů zpět.
+ThreatIntelIndicators,Threat intelligence,60,ano,ano: porovnání indikátorů s přihlášeními,Stačí 90 dnů.
+EmailEvents,Defender XDR,600,ano,ano: spojuje e-maily se SigninLogs za 90 dnů,Stačí 90 dnů.
+DeviceNetworkEvents,Defender XDR,6000,ano,ne,Hunting v Defenderu do 30 dnů zpět. Nic dalšího.
+DeviceProcessEvents,Defender XDR,4800,ano,ne,Hunting v Defenderu do 30 dnů zpět. Pro forenzní analýzu archiv na rok.

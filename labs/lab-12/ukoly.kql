@@ -1,0 +1,179 @@
+// Lab 12: Lov a hypotézy (lekce 21 a 22)
+//
+// Jak s tím pracovat:
+//  - Podrobné zadání a nápovědy jsou v README.md, řešení v solution/reseni.kql.md.
+//  - Spouštěj vždy jen jeden dotaz, ne celý soubor.
+//  - Kostry jsou v komentáři. Zkopíruj je, smaž // a nahraď ___.
+//  - Data jsou z 2. až 5. 11. 2026. Používej between (datetime(...) .. datetime(...)), ne ago().
+//  - Nejdřív vyplň v hypotezy.md, co by hypotézu vyvrátilo.
+
+
+// ---------------------------------------------------------------------------
+// ÚKOL 1a: H1, baseline veřejných adres
+// Tabulka: DeviceNetworkEvents
+//
+// DeviceNetworkEvents
+// | where Timestamp between (datetime(2026-11-02) .. datetime(2026-11-06))
+// | where RemoteIPType == "___"
+// | summarize Spojeni = count(), Zarizeni = dcount(___) by RemoteIP, InitiatingProcessFileName
+// | sort by Zarizeni asc, Spojeni desc
+
+// Můj dotaz:
+
+
+// ---------------------------------------------------------------------------
+// ÚKOL 1b: H1, rytmus
+// Sloupce: DeviceName, RemoteIP, Spojeni, Prvni, Posledni, Pulhodin, PrumerMinut
+//
+// | summarize Spojeni = count(), Prvni = min(Timestamp), Posledni = max(Timestamp), Pulhodin = dcount(bin(Timestamp, ___)) by DeviceName, RemoteIP
+// | where Spojeni >= ___
+// | extend PrumerMinut = round(datetime_diff("second", Posledni, Prvni) / 60.0 / (___), 1)
+
+// Můj dotaz:
+
+
+// ---------------------------------------------------------------------------
+// ÚKOL 1c: H1, porovnání s indikátory
+// Tabulky: DeviceNetworkEvents, ThreatIntelIndicators
+//
+// let Indikatory = ThreatIntelIndicators
+// | where ObservableKey == "ipv4-addr:value"
+// | project RemoteIP = ___, Confidence, IsActive, ValidUntil, Tags;
+// DeviceNetworkEvents
+// | where Timestamp between (datetime(2026-11-02) .. datetime(2026-11-06))
+// | summarize Spojeni = count(), Zarizeni = dcount(DeviceId) by RemoteIP
+// | join kind=inner Indikatory on ___
+
+// Můj dotaz:
+
+
+// Proč je nálezem jen jedna ze dvou adres:
+
+
+// ---------------------------------------------------------------------------
+// ÚKOL 2a: H2, baseline přihlášení podle země
+// Tabulka: SigninLogs
+// Sloupce: Location, Prihlaseni, Uctu, BezMFA
+
+// Můj dotaz:
+
+
+// ---------------------------------------------------------------------------
+// ÚKOL 2b: H2, úspěšná přihlášení mimo CZ
+// Sloupce: UserPrincipalName, IPAddress, Location, Prihlaseni, Prvni, Posledni, Overeni
+
+// Můj dotaz:
+
+
+// ---------------------------------------------------------------------------
+// ÚKOL 2c: H2, úspěšná přihlášení bez MFA podle adresy
+// Kolik jich je a kolik z nich je z kanceláře?
+
+// Můj dotaz:
+
+
+// ---------------------------------------------------------------------------
+// ÚKOL 2d: H2, bez MFA a zároveň mimo kanceláře
+//
+// | where IPAddress !in ("192.0.2.10", "192.0.2.20")
+
+// Můj dotaz:
+
+
+// ---------------------------------------------------------------------------
+// ÚKOL 2e: H2, co se dělo ze společné adresy
+// Tabulka: OfficeActivity (adresa je v ClientIP)
+
+// Můj dotaz:
+
+
+// ---------------------------------------------------------------------------
+// ÚKOL 3a: H3, baseline odeslaných bajtů
+// Tabulka: CommonSecurityLog
+//
+// CommonSecurityLog
+// | where TimeGenerated between (datetime(2026-11-02) .. datetime(2026-11-06))
+// | where DeviceAction == "allow" and SourceIP startswith "10.20."
+// | summarize Spojeni = count(), Median = percentile(SentBytes, ___), P95 = percentile(SentBytes, ___), Nejvic = max(SentBytes)
+
+// Můj dotaz:
+
+
+// ---------------------------------------------------------------------------
+// ÚKOL 3b: H3, spojení nad prahem
+// Můj práh a proč:
+
+// Můj dotaz:
+
+
+// ---------------------------------------------------------------------------
+// ÚKOL 3c: H3, kdo a čím data poslal
+// Tabulka: DeviceNetworkEvents
+
+// Můj dotaz:
+
+
+// ---------------------------------------------------------------------------
+// ÚKOL 3d: H3, co se dělo na stejném stroji předtím
+// Tabulka: DeviceFileEvents
+
+// Můj dotaz:
+
+
+// ---------------------------------------------------------------------------
+// ÚKOL 4: Zařízení, která alerty neviděly
+// Tabulky: DeviceNetworkEvents, AlertEvidence
+//
+// let VAlertech = AlertEvidence
+// | where isnotempty(DeviceName)
+// | distinct DeviceName;
+// DeviceNetworkEvents
+// | where ___
+// | summarize Spojeni = count(), Prvni = min(Timestamp) by DeviceName
+// | join kind=___ VAlertech on DeviceName
+
+// Můj dotaz:
+
+
+// ---------------------------------------------------------------------------
+// ÚKOL 5a: Souhrn firewallu po hodinách
+// Tabulka: CommonSecurityLog
+// Sloupce: Hodina, SourceIP, DestinationIP, DeviceAction, Connections, TotalSentBytes
+
+// Můj dotaz:
+
+
+// ---------------------------------------------------------------------------
+// ÚKOL 5b: Dotaz nad souhrnem
+//
+// let Souhrn = ___;
+// Souhrn
+// | where DestinationIP == "___"
+// | summarize RadkuSouhrnu = count(), Spojeni = sum(___), Odeslano = sum(___) by SourceIP
+
+// Můj dotaz:
+
+
+// ---------------------------------------------------------------------------
+// ÚKOL 6a: Baseline zemí pro KQL job
+// Tabulka: SigninLogs
+// Sloupce: UserPrincipalName, Location, Prihlaseni, BezMFA, PrvniVyskyt, PosledniVyskyt
+
+// Cvičná verze:
+
+
+// Verze pro portál (180 dní, konec now() - 15m):
+
+
+// ---------------------------------------------------------------------------
+// ÚKOL 6b: Co je 4. a 5. 11. nové proti 2. a 3. 11.
+//
+// let Historie = SigninLogs
+// | where TimeGenerated between (datetime(2026-11-02) .. datetime(2026-11-04))
+// | where ResultType == "0"
+// | distinct UserPrincipalName, Location;
+
+// Můj dotaz:
+
+
+// Proč v něm není Tomáš Král:

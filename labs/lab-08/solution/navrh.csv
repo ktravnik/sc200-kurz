@@ -1,0 +1,11 @@
+Tabulka,MBzaDen,UctovanyIngest,Vrstva,AnalyticsDnu,TotalDnu,IngestAnalyticsGB30dnu,IngestLakeGB30dnu,JenLakeGB,JenLakeUctovanoGB
+SigninLogs,1200,ano,Analytics,90,365,36,0,330,55
+SecurityEvent,4200,ano,Analytics,90,180,126,0,378,63
+CommonSecurityLog,18000,ano,Lake,0,730,0,540,13140,2190
+Syslog,2400,ano,Analytics,90,90,72,0,0,0
+OfficeActivity,900,ne,Analytics,90,365,27,0,247.5,41.25
+MicrosoftGraphActivityLogs,3600,ano,Lake,0,180,0,108,648,108
+ThreatIntelIndicators,60,ano,Analytics,90,90,1.8,0,0,0
+EmailEvents,600,ano,Analytics,90,90,18,0,0,0
+DeviceNetworkEvents,6000,ano,XDR,30,30,0,0,0,0
+DeviceProcessEvents,4800,ano,Lake,0,365,0,144,1752,292

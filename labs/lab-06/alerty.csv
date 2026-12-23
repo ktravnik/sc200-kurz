@@ -1,0 +1,28 @@
+Cislo,Timestamp,AlertId,Title,Severity,ServiceSource,Detekce,Entity,CvicnyKontext
+1,2026-11-02T02:58:00Z,zkbb6fe0f6aabc0721,Password Spray,High,Microsoft Entra ID Protection,vestavěná,tomas.kral; 203.0.113.77,
+2,2026-11-02T03:15:00Z,cviceni-01,SSH: mnoho neúspěšných přihlášení,Medium,Microsoft Sentinel,"naše Scheduled pravidlo, běh 15 min, lookback 1 h, práh 10 pokusů",203.0.113.77; zk-lnx-web01,
+3,2026-11-02T03:30:00Z,cviceni-02,SSH: mnoho neúspěšných přihlášení,Medium,Microsoft Sentinel,"naše Scheduled pravidlo, běh 15 min, lookback 1 h, práh 10 pokusů",203.0.113.77; zk-lnx-web01,
+4,2026-11-02T03:45:00Z,cviceni-03,SSH: mnoho neúspěšných přihlášení,Medium,Microsoft Sentinel,"naše Scheduled pravidlo, běh 15 min, lookback 1 h, práh 10 pokusů",203.0.113.77; zk-lnx-web01,
+5,2026-11-02T04:00:00Z,cviceni-04,SSH: mnoho neúspěšných přihlášení,Medium,Microsoft Sentinel,"naše Scheduled pravidlo, běh 15 min, lookback 1 h, práh 10 pokusů",203.0.113.77; zk-lnx-web01,
+6,2026-11-02T10:12:00Z,zkd8a75a760cae5e80,Unwanted software was prevented,Informational,Microsoft Defender for Endpoint,vestavěná,zk-nb-12; lista-prohlizece.exe,"Lištu má z počítače odinstalovat helpdesk, SOC nic neřeší."
+7,2026-11-02T16:00:00Z,cviceni-05,Neúspěšné přihlášení k serveru,Low,Microsoft Sentinel,"naše Scheduled pravidlo, běh 1 h, lookback 1 h, práh 1 pokus",jakub.prochazka; ZK-NB-09,
+8,2026-11-02T19:45:00Z,zk7b29473d96d3ed37,Suspicious inbox manipulation rule,Medium,Microsoft Defender for Cloud Apps,vestavěná,tomas.kral; 198.51.100.23,
+9,2026-11-03T00:00:00Z,cviceni-06,Spojení na adresu z threat intelligence,Medium,Microsoft Sentinel,"naše Scheduled pravidlo, běh 1 den, lookback 1 den, 1 alert za běh",192.0.2.143,
+10,2026-11-03T05:33:00Z,cviceni-07,Suspicious PowerShell command line,High,Microsoft Defender for Endpoint,vestavěná,zk-nb-05; system,Nástroj zk-sprava.exe nasadilo naše IT.
+11,2026-11-03T05:33:00Z,cviceni-08,Suspicious PowerShell command line,High,Microsoft Defender for Endpoint,vestavěná,zk-nb-11; system,Nástroj zk-sprava.exe nasadilo naše IT.
+12,2026-11-03T08:52:00Z,zk5160df5ca0a34490,Suspicious PowerShell command line,High,Microsoft Defender for Endpoint,vestavěná,zk-nb-07; lucie.horakova; faktura-2026-1187.docm,
+13,2026-11-03T09:10:00Z,zk78962be5a605a1b0,Connection to a custom network indicator,High,Microsoft Defender for Endpoint,vestavěná,zk-nb-07; 203.0.113.145,
+14,2026-11-03T15:00:00Z,cviceni-09,Neúspěšné přihlášení k serveru,Low,Microsoft Sentinel,"naše Scheduled pravidlo, běh 1 h, lookback 1 h, práh 1 pokus",filip.marek; ZK-NB-12,
+15,2026-11-04T00:00:00Z,cviceni-10,Spojení na adresu z threat intelligence,Medium,Microsoft Sentinel,"naše Scheduled pravidlo, běh 1 den, lookback 1 den, 1 alert za běh",192.0.2.143; 203.0.113.145,
+16,2026-11-04T05:18:00Z,cviceni-11,Suspicious PowerShell command line,High,Microsoft Defender for Endpoint,vestavěná,zk-nb-16; system,Nástroj zk-sprava.exe nasadilo naše IT.
+17,2026-11-04T10:00:00Z,cviceni-12,Neúspěšné přihlášení k serveru,Low,Microsoft Sentinel,"naše Scheduled pravidlo, běh 1 h, lookback 1 h, práh 1 pokus",svc-zaloha; ZK-NB-07,
+18,2026-11-04T11:40:00Z,zk5c33cf67b40cb149,Mass download by a single user,Medium,Microsoft Defender for Cloud Apps,vestavěná,lucie.horakova; 198.51.100.23,
+19,2026-11-04T12:00:00Z,cviceni-13,Neúspěšné přihlášení k serveru,Low,Microsoft Sentinel,"naše Scheduled pravidlo, běh 1 h, lookback 1 h, práh 1 pokus",martin.dvorak; ZK-NB-05,
+20,2026-11-04T13:00:00Z,cviceni-14,Neúspěšné přihlášení k serveru,Low,Microsoft Sentinel,"naše Scheduled pravidlo, běh 1 h, lookback 1 h, práh 1 pokus",alena.kucerova; ZK-NB-13,
+21,2026-11-04T13:31:00Z,zk15e203494acd6f95,Email reported by user as not junk,Low,Microsoft Defender for Office 365,vestavěná,eva.novotna,"Uživatelská hlášení pošty vyhodnocuje tým pošty, SOC s tímto typem trvale nepracuje."
+22,2026-11-05T00:00:00Z,cviceni-15,Spojení na adresu z threat intelligence,Medium,Microsoft Sentinel,"naše Scheduled pravidlo, běh 1 den, lookback 1 den, 1 alert za běh",192.0.2.143; 203.0.113.145,
+23,2026-11-05T05:53:00Z,cviceni-16,Suspicious PowerShell command line,High,Microsoft Defender for Endpoint,vestavěná,zk-nb-14; system,Nástroj zk-sprava.exe nasadilo naše IT.
+24,2026-11-05T11:05:00Z,zkb7633eeb5e9a6a51,Unfamiliar sign-in properties,Low,Microsoft Entra ID Protection,vestavěná,michal.urban; 192.0.2.88,Vedoucí potvrdil služební cestu v Berlíně do 6. 11. 2026. Do té doby čekej další stejné alerty.
+25,2026-11-05T13:00:00Z,cviceni-17,Neúspěšné přihlášení k serveru,Low,Microsoft Sentinel,"naše Scheduled pravidlo, běh 1 h, lookback 1 h, práh 1 pokus",petr.svoboda; ZK-NB-02,
+26,2026-11-05T15:00:00Z,cviceni-18,Neúspěšné přihlášení k serveru,Low,Microsoft Sentinel,"naše Scheduled pravidlo, běh 1 h, lookback 1 h, práh 1 pokus",hana.ruzickova; ZK-NB-15,
+27,2026-11-06T00:00:00Z,cviceni-19,Spojení na adresu z threat intelligence,Medium,Microsoft Sentinel,"naše Scheduled pravidlo, běh 1 den, lookback 1 den, 1 alert za běh",192.0.2.143,

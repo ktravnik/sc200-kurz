@@ -1,0 +1,92 @@
+// Lab 07: Sběr dat a DCR (lekce 09 a 10)
+//
+// Jak s tím pracovat:
+//  - Pod každý dotaz napiš své řešení. Spouštěj vždy jen jeden, ne celý soubor.
+//  - Data jsou z 2. až 5. 11. 2026. Používej between (datetime(...) .. datetime(...)), ne ago().
+//  - Kostry jsou v komentáři. Zkopíruj je, smaž // a nahraď ___.
+//  - Nápovědy jsou v README.md, řešení v solution/reseni.kql.md.
+
+
+// ---------------------------------------------------------------------------
+// DOTAZ 1: Co servery posílají (tabulka SecurityEvent, úkol 2)
+//
+// SecurityEvent
+// | where TimeGenerated between (datetime(2026-11-02) .. datetime(2026-11-06))
+// | summarize Pocet = count() by ___, ___
+// | sort by Computer asc, EventID asc
+
+// Můj dotaz:
+
+
+// ---------------------------------------------------------------------------
+// DOTAZ 2: Past s "and" (tabulka SecurityEvent, úkol 2)
+// Jedním řádkem spočítej Vsech, ChybneAnd (4624 and 4625) a SpravneOr (4624 or 4625).
+//
+// | summarize Vsech = count(), ChybneAnd = countif(___), SpravneOr = countif(___)
+
+// Můj dotaz:
+
+
+// ---------------------------------------------------------------------------
+// DOTAZ 3: Minimal, nebo Common (tabulka SecurityEvent, úkol 2)
+// Kolik z 90 událostí by přišlo při sadě Minimal a kolik při Common?
+//
+// | summarize Minimal = countif(EventID in (___)), Common = countif(EventID in (___))
+
+// Můj dotaz:
+
+
+// ---------------------------------------------------------------------------
+// DOTAZ 4: Rozbor CEF řádku (bez tabulky, úkol 3)
+//
+// let Radek = "<164>Nov  4 10:40:31 zk-fw01 CEF:0|Cvicny Vyrobce|ZK-Firewall|1.0|100|Traffic allowed|1|act=allow src=10.20.0.10 spt=32419 dst=203.0.113.145 dpt=443 proto=TCP app=ssl out=46310244 in=5120";
+// print SyslogMessage = Radek
+// | parse SyslogMessage with * "CEF:0|" DeviceVendor:string "|" ___
+
+// Můj dotaz:
+
+
+// ---------------------------------------------------------------------------
+// DOTAZ 5: Najdi stejný záznam v tabulce (CommonSecurityLog, úkol 3)
+
+// Můj dotaz:
+
+
+// ---------------------------------------------------------------------------
+// DOTAZ 6: Kdo ještě mluvil s 203.0.113.145 (CommonSecurityLog, úkol 3)
+// Pro každou SourceIP: Spojeni, Odeslano (bajty), Prvni, Posledni.
+
+// Můj dotaz:
+
+
+// ---------------------------------------------------------------------------
+// DOTAZ 7: Facility a úrovně (tabulka Syslog, úkol 4)
+
+// Můj dotaz:
+
+
+// ---------------------------------------------------------------------------
+// DOTAZ 8: Co zahodí minimální úroveň LOG_ERR u facility auth (tabulka Syslog, úkol 4)
+
+// Můj dotaz:
+
+
+// ---------------------------------------------------------------------------
+// DOTAZ 9: Není CEF i v tabulce Syslog? (tabulka Syslog, úkol 4)
+
+// Můj dotaz:
+
+
+// ---------------------------------------------------------------------------
+// DOTAZ 10: Kdo logy posílá a kdo je v nich jen zmíněný (tabulka SecurityEvent, úkol 5)
+// Spočítej různé Computer a různé neprázdné WorkstationName.
+
+// Můj dotaz:
+
+
+// ---------------------------------------------------------------------------
+// DOTAZ 11: Která tabulka zmlkla první (CommonSecurityLog, Syslog, SecurityEvent, úkol 6)
+// Pro každou tabulku: Tabulka, Radku, Posledni.
+
+// Můj dotaz:
+
